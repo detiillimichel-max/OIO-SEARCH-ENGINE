@@ -203,7 +203,7 @@
         for (const item of result.value.items) {
           const collection = item.record_type === "drive_folder" || item.record_type === "google_photos_share";
           const key = collection
-            ? item.record_type + ":" + item.id + ":" + normalizeLabel(item.title)
+            ? item.record_type + ":" + item.id
             : "file:" + (item.id || item.url);
           if (seen.has(key)) {
             const existingIndex = seen.get(key);
@@ -215,6 +215,29 @@
           seen.set(key, items.length);
           items.push(item);
         }
+      }
+
+      // Importação manual dos sete arquivos fornecidos.
+      try {
+        const manualResponse = await fetch("../data/drive-buscas-manual.json?v=" + Date.now(), { cache: "no-store" });
+        if (!manualResponse.ok) throw new Error("HTTP " + manualResponse.status + " ao ler o lote manual.");
+        const manualPayload = await manualResponse.json();
+        const manualItems = Array.isArray(manualPayload.items) ? manualPayload.items : [];
+        rawCount += Number(manualPayload.total_raw_records || manualItems.length);
+        for (const item of manualItems) {
+          const collection = item.record_type === "drive_folder" || item.record_type === "google_photos_share";
+          const key = collection ? item.record_type + ":" + item.id : "file:" + (item.id || item.url);
+          if (seen.has(key)) {
+            const existing = items[seen.get(key)];
+            existing.origin_lots = Array.from(new Set([...(existing.origin_lots || (existing.origin_lot ? [existing.origin_lot] : [])), ...(item.origin_lots || (item.origin_lot ? [item.origin_lot] : []))]));
+            if (titleQuality(item.title) > titleQuality(existing.title)) existing.title = item.title;
+            continue;
+          }
+          seen.set(key, items.length);
+          items.push(item);
+        }
+      } catch (error) {
+        failedLots.push("Importação manual dos sete lotes: " + String(error && error.message || error));
       }
 
       if (!items.length && failedLots.length === LOTS.length) {
