@@ -187,7 +187,21 @@ function render() {
     empty.textContent=catalog.length?"Nenhum resultado para este filtro.":"O catálogo carregou, mas não contém itens.";
     grid.appendChild(empty); return;
   }
-  for (const {item,index} of filtered) {
+  let row = null;
+  for (let cardIndex = 0; cardIndex < filtered.length; cardIndex += 1) {
+    const {item,index} = filtered[cardIndex];
+    if (cardIndex % 10 === 0) {
+      row = document.createElement("section");
+      row.className = "media-row";
+      row.setAttribute("aria-label", "Fileira " + (Math.floor(cardIndex / 10) + 1));
+      const rowCounter = document.createElement("div");
+      rowCounter.className = "media-row-counter";
+      const first = cardIndex + 1;
+      const last = Math.min(cardIndex + 10, filtered.length);
+      rowCounter.textContent = first + "–" + last + " de " + filtered.length;
+      row.appendChild(rowCounter);
+      grid.appendChild(row);
+    }
     const card=document.createElement("article"); card.className="media-card"; card.tabIndex=0; card.setAttribute("role","button"); card.setAttribute("aria-label","Reproduzir "+(item.title||"conteúdo"));
     const poster=document.createElement("div"); poster.className="poster-placeholder";
     const kind=resourceKind(item,item.url);
@@ -219,7 +233,7 @@ function render() {
     info.append(h,p,sourceTag); card.appendChild(info);
     card.addEventListener("click",()=>playItem(index));
     card.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();playItem(index);}});
-    grid.appendChild(card);
+    row.appendChild(card);
   }
 }
 async function loadCatalog() {
