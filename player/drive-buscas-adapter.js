@@ -131,7 +131,7 @@
       const line = lines[index].trim();
       if (!line) continue;
 
-      if (/^(?:filmes?(?:\s+drive)?|s[eé]ries?)$/i.test(line)) {
+      if (/^(?:filmes?(?:\s+drive)?|s[eé]ries?|desenhos?(?:\s+animados?)?|document[aá]rios?)$/i.test(line)) {
         const nextCategory = classifyHeading(line, category);
         if (nextCategory !== category) {
           currentSeriesTitle = "";
