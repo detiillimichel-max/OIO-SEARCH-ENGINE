@@ -301,12 +301,34 @@ document.querySelectorAll(".filter").forEach(button=>button.addEventListener("cl
   button.classList.add("active"); activeCategory=button.dataset.category; render();
 }));
 nextButton.addEventListener("click",playNextEpisode);
+
+// Navegação inferior: aplica o filtro escolhido sem misturar categorias.
+document.querySelectorAll("[data-bottom-category]").forEach(button => {
+  button.addEventListener("click", () => {
+    const category = button.dataset.bottomCategory;
+    activeCategory = category;
+    searchTerm = "";
+    searchInput.value = "";
+    document.querySelectorAll(".filter").forEach(tab => {
+      tab.classList.toggle("active", tab.dataset.category === category);
+    });
+    document.querySelectorAll(".bottom-link").forEach(link => link.classList.toggle("active", link === button));
+    render();
+    document.getElementById("biblioteca").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+});
+document.querySelectorAll(".bottom-link[href]").forEach(link => {
+  link.addEventListener("click", () => {
+    document.querySelectorAll(".bottom-link").forEach(item => item.classList.toggle("active", item === link));
+  });
+});
 document.getElementById("fullscreen-btn").addEventListener("click",()=>{
   const target=frame.querySelector("iframe,video")||frame;
   if(target.requestFullscreen) target.requestFullscreen().catch(()=>{});
   else if(frame.requestFullscreen) frame.requestFullscreen().catch(()=>{});
 });
 loadCatalog();
+window.addEventListener("load", () => { if (window.lucide?.createIcons) window.lucide.createIcons(); });
 
 
 // Abas de status: o conteúdo existente permanece isolado e inalterado.
