@@ -46,3 +46,9 @@ footer{padding:28px 18px;text-align:center;border-top:1px solid #ffffff12;color:
 .bottom-link{flex:1 0 0;min-width:48px}
 .bottom-link svg{width:20px;height:20px;stroke-width:2}
 @media(max-width:620px){.bottom-nav{gap:2px;padding-left:6px;padding-right:6px}.bottom-link{min-width:0}.bottom-link svg{width:20px;height:20px}.bottom-link small{font-size:8px}}
+
+/* Um único menu inferior para todas as categorias. */
+.bottom-nav{overflow-x:auto;justify-content:flex-start;gap:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.bottom-nav::-webkit-scrollbar{display:none}
+.bottom-link{flex:0 0 auto;min-width:64px}
+@media(max-width:620px){.bottom-link{min-width:64px}.bottom-link small{font-size:9px}}
