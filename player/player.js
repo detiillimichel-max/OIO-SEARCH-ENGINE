@@ -236,6 +236,47 @@ function render() {
     row.appendChild(card);
   }
 }
+function classifyGatewayVideo(video) {
+  const explicit = normalizeSearchText(video.category || "");
+  const folder = normalizeSearchText(video.folderPath || video.folder_path || video.path || "");
+  const title = normalizeSearchText(video.name || video.title || video.filename || "");
+  const text = folder + " " + title;
+
+  const has = pattern => pattern.test(text);
+  if (["filmes", "filme", "movies", "movie"].includes(explicit)) {
+    return { category: "filmes", reason: "Categoria informada pela fonte" };
+  }
+  if (["series", "serie", "tv"].includes(explicit)) {
+    return { category: "series", reason: "Categoria informada pela fonte" };
+  }
+  if (["desenhos", "desenho", "animacao", "anime", "cartoon"].includes(explicit)) {
+    return { category: "desenhos", reason: "Categoria informada pela fonte" };
+  }
+  if (["documentarios", "documentario", "documentary"].includes(explicit)) {
+    return { category: "documentarios", reason: "Categoria informada pela fonte" };
+  }
+
+  // Primeiro usa sinais fortes na pasta de origem; depois, padrões no título.
+  if (/(^| )(series|serie|seriados|temporadas|temporada|tv shows)( |$)/.test(folder) ||
+      /(?:s\d{1,2}\s*e\d{1,2}|\b\d{1,2}x\d{1,2}\b|episodio\s*\d+|temporada\s*\d+)/.test(title)) {
+    return { category: "series", reason: "Pasta, temporada ou episódio identificado pelo nome" };
+  }
+  if (/(^| )(documentarios|documentario|documentary|docs)( |$)/.test(folder) ||
+      /\b(documentario|documentary|documentarios)\b/.test(title)) {
+    return { category: "documentarios", reason: "Pasta ou título indica documentário" };
+  }
+  if (/(^| )(desenhos|desenho|animacoes|animacao|animes|anime|cartoons|cartoon|kids|infantil)( |$)/.test(folder) ||
+      /\b(anime|cartoon|animacao|desenho animado|desenhos animados)\b/.test(title)) {
+    return { category: "desenhos", reason: "Pasta ou título indica animação" };
+  }
+  if (/(^| )(filmes|filme|movies|movie|cinema|longas)( |$)/.test(folder)) {
+    return { category: "filmes", reason: "Pasta de origem indica filmes" };
+  }
+
+  // Não adivinha a categoria quando nome e pasta não fornecem evidência.
+  return { category: "videos", reason: "Aguardando classificação por pasta ou metadados" };
+}
+
 async function loadCatalog() {
   statusEl.textContent = "Carregando catálogo local e Gateway…";
   try {
@@ -288,7 +329,8 @@ async function loadCatalog() {
           mimeType: video.mimeType || "",
           url: video.url || video.webViewLink || video.previewUrl || "",
           poster: video.thumbnailUrl || "",
-          category: "videos",
+          category: classifyGatewayVideo(video).category,
+          classification_reason: classifyGatewayVideo(video).reason,
           description: "Arquivo listado no Google Drive pelo OIO-DRIVE-GATEWAY. Acesso público e reprodução ainda não verificados.",
           source: "OIO-DRIVE-GATEWAY",
           access: video.access || "ACCESS_UNKNOWN",
