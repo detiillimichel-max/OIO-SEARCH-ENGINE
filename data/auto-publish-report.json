@@ -1,7 +1,7 @@
 {
-  "ran_at_utc": "2026-11-29T09:27:15.177772+00:00",
-  "ran_at_local": "2026-11-29T06:27:15.177772-03:00",
-  "requested_batch_size": 70,
+  "ran_at_utc": "2026-11-29T18:12:21.753673+00:00",
+  "ran_at_local": "2026-11-29T15:12:21.753673-03:00",
+  "requested_batch_size": 50,
   "published_count": 0,
   "remaining_queue_count": 0,
   "feed_count": 0,
