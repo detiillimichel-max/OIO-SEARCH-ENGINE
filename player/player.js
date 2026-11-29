@@ -171,7 +171,7 @@ async function loadCatalog() {
   statusEl.textContent = "Carregando catálogo local e Gateway…";
   try {
     // As duas fontes são lidas separadamente. O catálogo local nunca é substituído.
-    const [localResult, gatewayResult, driveBuscasResult] = await Promise.allSettled([
+    const [localResult, gatewayResult, driveBuscasResult, discoveryResult] = await Promise.allSettled([
       fetch(CATALOG_URL + "?v=" + Date.now(), { cache: "no-store" }).then(async response => {
         if (!response.ok) throw new Error("Catálogo local: HTTP " + response.status);
         return response.json();
@@ -182,6 +182,10 @@ async function loadCatalog() {
           throw new Error("Adaptador Drive-buscas não carregado.");
         }
         return window.OIODriveBuscas.load();
+      }),
+      fetch("../data/discovery-library.json?v=" + Date.now(), {cache:"no-store"}).then(async response => {
+        if (!response.ok) throw new Error("Biblioteca de desenhos: HTTP " + response.status);
+        return response.json();
       })
     ]);
 
@@ -189,6 +193,7 @@ async function loadCatalog() {
     let gatewayItems = [];
     let driveBuscasItems = [];
     let driveBuscasMeta = {};
+    let drawingItems = [];
     let localError = null;
     let gatewayError = null;
     let driveBuscasError = null;
@@ -228,6 +233,16 @@ async function loadCatalog() {
       console.warn("OIO Media: Gateway indisponível; mantendo catálogo local.", gatewayError);
     }
 
+    if (discoveryResult.status === "fulfilled" && Array.isArray(discoveryResult.value.items)) {
+      drawingItems = discoveryResult.value.items.flatMap(folder =>
+        (folder.files || []).filter(file => ["desenhos_animacoes", "desenhos"].includes(String(file.category || folder.category || "").toLowerCase())).map(file => ({
+          ...file, title: file.name || "Desenho sem título", category: "desenhos",
+          source: "OIO-DISCOVERY-LIBRARY", record_type: "drive_file", playback_type: "drive_preview",
+          authorized: false, discovery_candidate: true, folder_title: folder.title || "",
+          description: "Identificado pelo motor de descoberta; acesso individual e autorização ainda não verificados."
+        }))
+      );
+    } else { console.warn("OIO Media: desenhos indisponíveis.", discoveryResult.reason); }
     if (driveBuscasResult.status === "fulfilled" && driveBuscasResult.value && Array.isArray(driveBuscasResult.value.items)) {
       driveBuscasItems = driveBuscasResult.value.items;
       driveBuscasMeta = driveBuscasResult.value.meta || {};
@@ -247,7 +262,7 @@ async function loadCatalog() {
     // Mantém primeiro os itens antigos e acrescenta os novos sem duplicar IDs do Drive.
     const merged = [];
     const seen = new Set();
-    for (const item of [...localItems, ...gatewayItems, ...driveBuscasItems]) {
+    for (const item of [...localItems, ...gatewayItems, ...driveBuscasItems, ...drawingItems]) {
       const url = item.url || item.previewUrl || item.embed_url || "";
       const collection = item.record_type === "drive_folder" || item.record_type === "google_photos_share";
       const sourceId = String(item.id || driveFileId(url) || url).trim();
@@ -259,7 +274,7 @@ async function loadCatalog() {
       merged.push({
         ...item,
         title: item.title || item.name || ("Vídeo " + (merged.length + 1)),
-        category: item.category || "filmes",
+        category: ["desenhos_animacoes", "desenhos"].includes(String(item.category || "").toLowerCase()) ? "desenhos" : (item.category === "filmes_series" ? "filmes" : (item.category || "filmes")),
         url
       });
     }
