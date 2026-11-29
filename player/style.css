@@ -39,3 +39,10 @@ footer{padding:28px 18px;text-align:center;border-top:1px solid #ffffff12;color:
 @media(max-width:900px){.media-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}}
 @media(max-width:620px){.media-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.media-card{aspect-ratio:2/3;border-radius:17px}.media-card .media-info{padding:42px 12px 14px}.media-card .media-info h3{font-size:13px;line-height:1.28}.media-card .media-info p{font-size:10px}.media-card .poster-tag{top:10px;left:10px;font-size:9px}.media-card .poster-play{width:44px;height:44px}}
 @media(min-width:1100px){.media-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}}
+
+/* Barra de navegação completa; Lucide permanece em 20px. */
+.bottom-nav{overflow-x:auto;justify-content:space-between;scrollbar-width:none}
+.bottom-nav::-webkit-scrollbar{display:none}
+.bottom-link{flex:1 0 0;min-width:48px}
+.bottom-link svg{width:20px;height:20px;stroke-width:2}
+@media(max-width:620px){.bottom-nav{gap:2px;padding-left:6px;padding-right:6px}.bottom-link{min-width:0}.bottom-link svg{width:20px;height:20px}.bottom-link small{font-size:8px}}
