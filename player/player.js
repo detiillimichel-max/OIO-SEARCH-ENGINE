@@ -45,8 +45,42 @@ function driveFileId(value) {
   try {
     const u = new URL(value);
     if (!["drive.google.com", "docs.google.com"].includes(u.hostname)) return null;
-    return u.pathname.match(/\/file\/d\/([a-zA-Z0-9_-]+)/)?.[1] || u.searchParams.get("id");
+    return u.pathname.match(/\\/file\\/d\\/([a-zA-Z0-9_-]+)/)?.[1] || u.searchParams.get("id");
   } catch { return null; }
+}
+function driveFolderId(value) {
+  try {
+    const u = new URL(value);
+    if (u.hostname !== "drive.google.com") return null;
+    return u.pathname.match(/\\/(?:drive\\/(?:mobile\\/|u\\/\\d+\\/)?folders|folders)\\/([a-zA-Z0-9_-]+)/i)?.[1] || null;
+  } catch { return null; }
+}
+function resourceKind(item, url) {
+  const type = String(item.record_type || "").toLowerCase();
+  if (type === "drive_folder" || driveFolderId(url)) return "drive_folder";
+  if (type === "google_photos_share" || /(?:photos\\.google\\.com|photos\\.app\\.goo\\.gl)/i.test(url)) return "google_photos_share";
+  if (driveFileId(url)) return "drive_file";
+  return "external";
+}
+function resourceKey(item, url) {
+  const kind = resourceKind(item, url);
+  const id = kind === "drive_file" ? driveFileId(url)
+    : kind === "drive_folder" ? driveFolderId(url)
+    : (item.source_id || item.id || "");
+  if (id && kind !== "external") return kind + ":" + id;
+  try {
+    const parsed = new URL(url);
+    parsed.hash = "";
+    return "external:" + parsed.href;
+  } catch { return "external:" + String(url || "").trim(); }
+}
+function mergeProvenance(target, incoming) {
+  const values = value => Array.isArray(value) ? value : (value ? [value] : []);
+  target.sources = Array.from(new Set([...values(target.sources), target.source, ...values(incoming.sources), incoming.source].filter(Boolean).map(String)));
+  target.origin_lots = Array.from(new Set([...values(target.origin_lots), target.origin_lot, ...values(incoming.origin_lots), incoming.origin_lot].filter(Boolean).map(String)));
+  target.duplicate_count = Number(target.duplicate_count || 0) + Number(incoming.duplicate_count || 0) + 1;
+  if ((!target.title || /^(?:conteúdo sem título|vídeo sem título|sem título)$/i.test(target.title)) &&
+      incoming.title && !/^(?:conteúdo sem título|vídeo sem título|sem título)$/i.test(incoming.title)) target.title = incoming.title;
 }
 function showDriveFallback(url, label = "Abrir no Google Drive") {
   const link = document.createElement("a");
@@ -85,8 +119,20 @@ function playItem(index) {
   kindEl.textContent = (item.category || "FILMES").toUpperCase();
   nextButton.disabled = index >= catalog.length - 1;
   frame.replaceChildren();
+  const kind = resourceKind(item, url);
   const id = driveFileId(url);
-  if (id) {
+  if (kind === "drive_folder" || kind === "google_photos_share" || kind === "external") {
+    const link = showDriveFallback(url,
+      kind === "drive_folder" ? "Abrir coleção no Google Drive" :
+      kind === "google_photos_share" ? "Abrir coleção no Google Fotos" : "Abrir fonte externa");
+    link.classList.add("player-source-action");
+    frame.appendChild(link);
+    note.textContent = kind === "drive_folder"
+      ? "Coleção preservada como card. Abra a pasta para acessar os vídeos; os arquivos internos ainda precisam ser enumerados individualmente."
+      : kind === "google_photos_share"
+        ? "Coleção do Google Fotos preservada como card e aberta na fonte original."
+        : "Link externo preservado como card e aberto na fonte original.";
+  } else if (id) {
     const iframe = document.createElement("iframe");
     iframe.src = "https://drive.google.com/file/d/" + encodeURIComponent(id) + "/preview";
     iframe.title = item.title || "Pré-visualização Google Drive";
@@ -144,6 +190,7 @@ function render() {
   for (const {item,index} of filtered) {
     const card=document.createElement("article"); card.className="media-card"; card.tabIndex=0; card.setAttribute("role","button"); card.setAttribute("aria-label","Reproduzir "+(item.title||"conteúdo"));
     const poster=document.createElement("div"); poster.className="poster-placeholder";
+    const kind=resourceKind(item,item.url);
     const fileId=driveFileId(item.url);
     if(fileId){
       const image=document.createElement("img");
@@ -160,8 +207,16 @@ function render() {
     poster.append(shade,playMark,tag); card.appendChild(poster);
     const info=document.createElement("div"); info.className="media-info";
     const h=document.createElement("h3"); h.textContent=item.title||"Sem título";
-    const p=document.createElement("p"); p.textContent="▶  Assistir agora";
-    info.append(h,p); card.appendChild(info);
+    const p=document.createElement("p");
+    p.textContent = kind === "drive_folder" ? "▣  Abrir coleção"
+      : kind === "google_photos_share" ? "↗  Abrir Google Fotos"
+      : kind === "external" ? "↗  Abrir fonte externa" : "▶  Assistir agora";
+    const sourceTag=document.createElement("small");
+    sourceTag.className="media-source-kind";
+    sourceTag.textContent = kind === "drive_folder" ? "COLEÇÃO"
+      : kind === "google_photos_share" ? "GOOGLE FOTOS"
+      : kind === "external" ? "LINK EXTERNO" : "ARQUIVO";
+    info.append(h,p,sourceTag); card.appendChild(info);
     card.addEventListener("click",()=>playItem(index));
     card.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();playItem(index);}});
     grid.appendChild(card);
@@ -259,27 +314,42 @@ async function loadCatalog() {
         String(gatewayError.message || gatewayError));
     }
 
-    // Mantém primeiro os itens antigos e acrescenta os novos sem duplicar IDs do Drive.
+    // Unifica todas as fontes sem descartar a procedência dos registros repetidos.
     const merged = [];
-    const seen = new Set();
-    for (const item of [...localItems, ...gatewayItems, ...driveBuscasItems, ...drawingItems]) {
+    const seen = new Map();
+    const incomingItems = [...localItems, ...gatewayItems, ...driveBuscasItems, ...drawingItems];
+    let invalidUrlCount = 0;
+    for (const item of incomingItems) {
       const url = item.url || item.previewUrl || item.embed_url || "";
-      const collection = item.record_type === "drive_folder" || item.record_type === "google_photos_share";
-      const sourceId = String(item.id || driveFileId(url) || url).trim();
-      const key = collection
-        ? "collection:" + item.record_type + ":" + sourceId + ":" + normalizeSearchText(item.title)
-        : "file:" + String(driveFileId(url) || item.id || url).trim();
-      if (!sourceId || seen.has(key)) continue;
-      seen.add(key);
-      merged.push({
+      if (!safeUrl(url)) { invalidUrlCount += 1; continue; }
+      const key = resourceKey(item, url);
+      if (seen.has(key)) {
+        mergeProvenance(merged[seen.get(key)], item);
+        continue;
+      }
+      const kind = resourceKind(item, url);
+      const normalized = {
         ...item,
-        title: item.title || item.name || ("Vídeo " + (merged.length + 1)),
+        id: item.id || driveFileId(url) || driveFolderId(url) || key,
+        title: item.title || item.name || item.filename || ("Conteúdo " + (merged.length + 1)),
         category: ["desenhos_animacoes", "desenhos"].includes(String(item.category || "").toLowerCase()) ? "desenhos" : (item.category === "filmes_series" ? "filmes" : (item.category || "filmes")),
-        url
-      });
+        record_type: kind,
+        playback_type: kind === "drive_file" ? "drive_preview" : (kind === "drive_folder" || kind === "google_photos_share" ? "external" : (item.playback_type || "external")),
+        url,
+        sources: Array.from(new Set([...(Array.isArray(item.sources) ? item.sources : []), item.source].filter(Boolean).map(String))),
+        origin_lots: Array.from(new Set([...(Array.isArray(item.origin_lots) ? item.origin_lots : []), item.origin_lot].filter(Boolean).map(String))),
+        duplicate_count: Number(item.duplicate_count || 0)
+      };
+      seen.set(key, merged.length);
+      merged.push(normalized);
     }
 
-    catalog = merged.filter(item => safeUrl(item.url));
+    catalog = merged;
+    const cardTypes = catalog.reduce((counts, item) => {
+      const kind = resourceKind(item, item.url);
+      counts[kind] = (counts[kind] || 0) + 1;
+      return counts;
+    }, {});
     const gatewayCount = gatewayItems.filter(item => safeUrl(item.url)).length;
     const localCount = localItems.filter(item => safeUrl(item.url)).length;
     const sourceLabel = gatewayError
@@ -296,8 +366,12 @@ async function loadCatalog() {
       ? " • Drive-buscas indisponível"
       : " • Drive-buscas: " + driveBuscasCount + " registros únicos de " + driveBuscasRawCount +
         " referências (" + driveBuscasDuplicateCount + " duplicadas)";
-    statusEl.textContent = sourceLabel + " • " + catalog.length +
-      " itens (" + localCount + " catálogo original + " + gatewayCount + " Gateway antes de deduplicar)" + importLabel + refreshLabel;
+    statusEl.textContent = sourceLabel + " • " + catalog.length + " cards únicos" +
+      " (" + localCount + " catálogo + " + gatewayCount + " Gateway antes de deduplicar)" +
+      " • arquivos: " + (cardTypes.drive_file || 0) +
+      " • pastas: " + (cardTypes.drive_folder || 0) +
+      " • externos: " + ((cardTypes.external || 0) + (cardTypes.google_photos_share || 0)) +
+      " • URLs inválidas: " + invalidUrlCount + importLabel + refreshLabel;
     render();
   } catch (error) {
     statusEl.textContent = "Falha ao carregar catálogo";
