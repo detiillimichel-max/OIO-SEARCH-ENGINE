@@ -54,8 +54,8 @@ footer{padding:28px 18px;text-align:center;border-top:1px solid #ffffff12;color:
 @media(max-width:620px){.bottom-link{min-width:64px}.bottom-link small{font-size:9px}}
 
 
-/* OIO MEDIA — grade fixa de 10 cards por fileira, inclusive no celular.
-   Em telas estreitas a fileira rola horizontalmente; nunca reduz a quantidade. */
+/* OIO MEDIA — dez cards por fileira, mantendo o tamanho visual da grade de dois.
+   A fileira rola horizontalmente; cada card conserva aproximadamente metade da largura útil. */
 #media-grid.media-grid{
   display:flex!important;
   flex-direction:column!important;
@@ -64,11 +64,18 @@ footer{padding:28px 18px;text-align:center;border-top:1px solid #ffffff12;color:
   overflow:visible;
 }
 #media-grid .media-row{
+  --oio-row-card-width:clamp(170px,calc((100vw - 54px)/2),380px);
   display:grid;
-  grid-template-columns:repeat(10,minmax(0,1fr));
+  grid-template-columns:repeat(10,var(--oio-row-card-width));
   gap:12px;
-  min-width:0;
-  width:100%;
+  min-width:100%;
+  width:max-content;
+  max-width:none;
+  overflow-x:auto;
+  overflow-y:hidden;
+  padding-bottom:9px;
+  scrollbar-width:thin;
+  -webkit-overflow-scrolling:touch;
 }
 #media-grid .media-row-counter{
   grid-column:1/-1;
@@ -86,18 +93,9 @@ footer{padding:28px 18px;text-align:center;border-top:1px solid #ffffff12;color:
   letter-spacing:.04em;
   font-variant-numeric:tabular-nums;
 }
-#media-grid .media-card{min-width:0;width:100%}
-@media(max-width:900px){
-  #media-grid .media-row{
-    overflow-x:auto;
-    overflow-y:hidden;
-    grid-template-columns:repeat(10,minmax(112px,1fr));
-    padding-bottom:8px;
-    scrollbar-width:thin;
-    -webkit-overflow-scrolling:touch;
-  }
+#media-grid .media-card{
+  min-width:0;
+  width:var(--oio-row-card-width);
+  max-width:var(--oio-row-card-width);
 }
-@media(max-width:620px){
-  #media-grid .media-row{grid-template-columns:repeat(10,minmax(112px,1fr));gap:9px}
-  #media-grid .media-row-counter{position:sticky;left:0}
-}
+#media-grid .media-row-counter{position:sticky;left:0;z-index:2}
