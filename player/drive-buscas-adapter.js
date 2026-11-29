@@ -2,11 +2,16 @@
   "use strict";
 
   const LOTS = [
-    "https://raw.githubusercontent.com/detiillimichel-max/Drive-buscas-/main/lotes/lote-001.md",
-    "https://raw.githubusercontent.com/detiillimichel-max/Drive-buscas-/main/lotes/lote-002.md",
-    "https://raw.githubusercontent.com/detiillimichel-max/Drive-buscas-/main/lotes/lote-003.md",
-    "https://raw.githubusercontent.com/detiillimichel-max/Drive-buscas-/main/lotes/lote-004.md",
-    "https://raw.githubusercontent.com/detiillimichel-max/Drive-buscas-/main/lotes/lote-005.md"
+    "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-001.md",
+    "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-002.md",
+    "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-003.md",
+    "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-004.md",
+    "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-005.md",
+    "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-006%20(2).md",
+    "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-007.md",
+    "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-008.md",
+    "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-009.md",
+    "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-010.md"
   ];
 
   function extractSourceId(url) {
