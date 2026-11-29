@@ -45,20 +45,20 @@ function driveFileId(value) {
   try {
     const u = new URL(value);
     if (!["drive.google.com", "docs.google.com"].includes(u.hostname)) return null;
-    return u.pathname.match(/\\/file\\/d\\/([a-zA-Z0-9_-]+)/)?.[1] || u.searchParams.get("id");
+    return u.pathname.match(/\/file\/d\/([a-zA-Z0-9_-]+)/)?.[1] || u.searchParams.get("id");
   } catch { return null; }
 }
 function driveFolderId(value) {
   try {
     const u = new URL(value);
     if (u.hostname !== "drive.google.com") return null;
-    return u.pathname.match(/\\/(?:drive\\/(?:mobile\\/|u\\/\\d+\\/)?folders|folders)\\/([a-zA-Z0-9_-]+)/i)?.[1] || null;
+    return u.pathname.match(/\/(?:drive\/(?:mobile\/|u\/\d+\/)?folders|folders)\/([a-zA-Z0-9_-]+)/i)?.[1] || null;
   } catch { return null; }
 }
 function resourceKind(item, url) {
   const type = String(item.record_type || "").toLowerCase();
   if (type === "drive_folder" || driveFolderId(url)) return "drive_folder";
-  if (type === "google_photos_share" || /(?:photos\\.google\\.com|photos\\.app\\.goo\\.gl)/i.test(url)) return "google_photos_share";
+  if (type === "google_photos_share" || /(?:photos\.google\.com|photos\.app\.goo\.gl)/i.test(url)) return "google_photos_share";
   if (driveFileId(url)) return "drive_file";
   return "external";
 }
