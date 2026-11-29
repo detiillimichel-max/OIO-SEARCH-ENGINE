@@ -1,14 +1,15 @@
 const CACHE_PREFIX = "oio-media-player-";
-const CACHE_NAME = CACHE_PREFIX + "v21";
+const CACHE_NAME = CACHE_PREFIX + "v22";
 const APP_SHELL = [
   "./",
   "./index.html",
-  "./style.css?v=2.1.1",
+  "./style.css?v=2.1.2",
   "./electric-cinema.css?v=1.0.0",
-  "./player.js?v=1.1.3.15",
+  "./player.js?v=1.1.3.16",
   "./drive-buscas-adapter.js?v=1.2.0",
   "./manifest.json",
   "../data/drive-buscas-manual.json",
+  "../data/discovery-library.json",
   "./icons/oio-media.svg",
   "./cinematic-ui.js?v=1.0.1"
 ];
