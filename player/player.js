@@ -302,24 +302,38 @@ document.querySelectorAll(".filter").forEach(button=>button.addEventListener("cl
 }));
 nextButton.addEventListener("click",playNextEpisode);
 
-// Navegação inferior: aplica o filtro escolhido sem misturar categorias.
+// Navegação Lucide: atalhos para todas as áreas existentes do aplicativo.
+function setActiveBottom(link) {
+  document.querySelectorAll(".bottom-link").forEach(item => item.classList.toggle("active", item === link));
+}
 document.querySelectorAll("[data-bottom-category]").forEach(button => {
   button.addEventListener("click", () => {
     const category = button.dataset.bottomCategory;
     activeCategory = category;
     searchTerm = "";
     searchInput.value = "";
-    document.querySelectorAll(".filter").forEach(tab => {
-      tab.classList.toggle("active", tab.dataset.category === category);
-    });
-    document.querySelectorAll(".bottom-link").forEach(link => link.classList.toggle("active", link === button));
+    document.querySelectorAll(".filter").forEach(tab => tab.classList.toggle("active", tab.dataset.category === category));
+    setActiveBottom(button);
     render();
-    document.getElementById("biblioteca").scrollIntoView({ behavior: "smooth", block: "start" });
+    document.getElementById("biblioteca").scrollIntoView({behavior:"smooth",block:"start"});
   });
 });
-document.querySelectorAll(".bottom-link[href]").forEach(link => {
-  link.addEventListener("click", () => {
-    document.querySelectorAll(".bottom-link").forEach(item => item.classList.toggle("active", item === link));
+document.querySelectorAll("[data-bottom-target]").forEach(link => {
+  link.addEventListener("click", event => {
+    event.preventDefault();
+    const target = link.dataset.bottomTarget;
+    setActiveBottom(link);
+    if (target === "inicio") {
+      activeCategory = "todos"; searchTerm = ""; searchInput.value = "";
+      document.querySelectorAll(".filter").forEach(tab => tab.classList.toggle("active", tab.dataset.category === "todos"));
+      render();
+    }
+    const defined = target === "workspace-defined";
+    document.getElementById("workspace-existing").hidden = defined;
+    document.getElementById("workspace-existing").classList.toggle("active", !defined);
+    document.getElementById("workspace-defined").hidden = !defined;
+    document.getElementById("workspace-defined").classList.toggle("active", defined);
+    document.getElementById(target)?.scrollIntoView({behavior:"smooth",block:"start"});
   });
 });
 document.getElementById("fullscreen-btn").addEventListener("click",()=>{
