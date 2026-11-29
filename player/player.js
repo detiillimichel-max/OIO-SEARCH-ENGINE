@@ -235,14 +235,14 @@ async function loadCatalog() {
 
     if (discoveryResult.status === "fulfilled" && Array.isArray(discoveryResult.value.items)) {
       drawingItems = discoveryResult.value.items.flatMap(folder =>
-        (folder.files || []).filter(file => ["desenhos_animacoes", "desenhos"].includes(String(file.category || folder.category || "").toLowerCase())).map(file => ({
-          ...file, title: file.name || "Desenho sem título", category: "desenhos",
+        (folder.files || []).map(file => ({
+          ...file, title: file.name || "Arquivo sem título", category: file.category || "videos",
           source: "OIO-DISCOVERY-LIBRARY", record_type: "drive_file", playback_type: "drive_preview",
           authorized: false, discovery_candidate: true, folder_title: folder.title || "",
-          description: "Identificado pelo motor de descoberta; acesso individual e autorização ainda não verificados."
+          description: file.classification_reason || "Classificação por nome e pasta; acesso individual ainda não verificado."
         }))
       );
-    } else { console.warn("OIO Media: desenhos indisponíveis.", discoveryResult.reason); }
+    } else { console.warn("OIO Media: biblioteca classificada indisponível.", discoveryResult.reason); }
     if (driveBuscasResult.status === "fulfilled" && driveBuscasResult.value && Array.isArray(driveBuscasResult.value.items)) {
       driveBuscasItems = driveBuscasResult.value.items;
       driveBuscasMeta = driveBuscasResult.value.meta || {};
@@ -374,112 +374,4 @@ document.querySelectorAll("[data-workspace]").forEach(button => {
 });
 
 
-// Camada separada de descobertas: não altera nem substitui data/catalog.json.
-const DISCOVERY_URL = "../data/discovery-candidates.json";
-const DISCOVERY_LIBRARY_URL = "../data/discovery-library.json";
-const discoveryGrid = document.getElementById("discovery-grid");
-const discoveryCount = document.getElementById("discovery-count");
-const discoverySearch = document.getElementById("discovery-search");
-let discoveries = [];
-let discoveryStatus = "all";
-let discoveryTerm = "";
 
-const discoveryLabels = {
-  page_reachable_unverified: "Página respondeu · não confirmada",
-  login_required: "Exige login",
-  restricted: "Restrito",
-  unknown: "Sem verificação"
-};
-function renderDiscoveries() {
-  if (!discoveryGrid) return;
-  const filtered = discoveries.filter(item => {
-    const statusOk = discoveryStatus === "all" || item.category === discoveryStatus;
-    const text = [item.title, item.name, item.url, item.kind, item.category, item.folder_title].join(" ").toLocaleLowerCase("pt-BR");
-    return statusOk && text.includes(discoveryTerm);
-  });
-  discoveryCount.textContent = discoveries.length + " candidatos encontrados · " + filtered.length + " exibidos";
-  discoveryGrid.replaceChildren();
-  if (!filtered.length) {
-    const empty = document.createElement("div");
-    empty.className = "empty-library";
-    empty.textContent = discoveries.length ? "Nenhuma descoberta corresponde ao filtro." : "Nenhum candidato disponível.";
-    discoveryGrid.appendChild(empty);
-    return;
-  }
-  for (const item of filtered) {
-    const card = document.createElement("article");
-    card.className = "discovery-card";
-    const heading = document.createElement("div");
-    heading.className = "discovery-card-heading";
-    const title = document.createElement("h3");
-    title.textContent = item.title || item.name || (item.kind === "folder" ? "Pasta pública candidata" : "Arquivo candidato");
-    const status = document.createElement("span");
-    status.className = "discovery-status status-" + item.verification_status;
-    status.textContent = discoveryLabels[item.verification_status] || discoveryLabels.unknown;
-    heading.append(title, status);
-    if (item.thumbnail) {
-      const poster = document.createElement("img");
-      poster.className = "discovery-thumbnail";
-      poster.loading = "lazy";
-      poster.alt = "";
-      poster.src = item.thumbnail;
-      poster.addEventListener("error", () => poster.remove(), { once: true });
-      card.appendChild(poster);
-    }
-    const details = document.createElement("p");
-    details.textContent = [item.folder_path || item.folder_title, item.kind || "item", item.source || "coleção pública"].filter(Boolean).join(" · ");
-    const evidence = document.createElement("p");
-    evidence.className = "discovery-evidence";
-    evidence.textContent = item.evidence || "Ainda não há evidência de acesso anônimo.";
-    const link = document.createElement("a");
-    link.className = "discovery-open";
-    link.href = item.url;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-    link.textContent = item.kind === "folder" ? "Abrir pasta no Drive ↗" : "Abrir item no Drive ↗";
-    card.append(heading, details, evidence, link);
-    discoveryGrid.appendChild(card);
-  }
-}
-async function loadDiscoveries() {
-  if (!discoveryGrid) return;
-  try {
-    const response = await fetch(DISCOVERY_LIBRARY_URL + "?v=" + Date.now(), {cache:"no-store"});
-    if (!response.ok) throw new Error("Catálogo multimídia: HTTP " + response.status);
-    const payload = await response.json();
-    discoveries = (payload.items || []).flatMap(folder =>
-      (folder.files || []).map(file => ({
-        ...file,
-        title: file.name || "Arquivo de mídia",
-        folder_title: folder.title || "Pasta do Google Drive",
-        url: file.url,
-        category: file.category,
-        kind: "file",
-        verification_status: "listed",
-        evidence: "Arquivo identificado na listagem pública da pasta."
-      }))
-    ).filter(item => safeUrl(item.url) && ["videos","filmes_series","desenhos_animacoes","musicas"].includes(item.category));
-    renderDiscoveries();
-    if (!discoveries.length) {
-      discoveryCount.textContent = "Nenhum arquivo de mídia listado ainda";
-    }
-  } catch (error) {
-    discoveryCount.textContent = "Catálogo multimídia ainda não gerado";
-    discoveryGrid.replaceChildren();
-    const message = document.createElement("div");
-    message.className = "empty-library";
-    message.textContent = "Execute o workflow OIO Media Folder Classification no GitHub Actions. " + (error.message || error);
-    discoveryGrid.appendChild(message);
-    console.error("OIO discoveries:", error);
-  }
-}
-if (discoverySearch) discoverySearch.addEventListener("input", () => {
-  discoveryTerm = discoverySearch.value.trim().toLocaleLowerCase("pt-BR");
-  renderDiscoveries();
-});
-document.querySelectorAll("[data-discovery-status]").forEach(button => button.addEventListener("click", () => {
-  document.querySelectorAll("[data-discovery-status]").forEach(tab => tab.classList.toggle("active", tab === button));
-  discoveryStatus = button.dataset.discoveryStatus;
-  renderDiscoveries();
-}));
-loadDiscoveries();
