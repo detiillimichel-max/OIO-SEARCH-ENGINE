@@ -7,7 +7,7 @@
   <meta name="description" content="OIO MEDIA — sua biblioteca cinematográfica.">
   <title>OIO MEDIA — Streaming</title>
   <link rel="manifest" href="./manifest.json">
-  <link rel="stylesheet" href="./style.css?v=2.1.0">
+  <link rel="stylesheet" href="./style.css?v=2.1.1">
   <link rel="stylesheet" href="./electric-cinema.css?v=1.1.0">
 </head>
 <body>
@@ -96,15 +96,17 @@
 </main>
 
 <nav class="bottom-nav" aria-label="Navegação principal">
-  <a class="bottom-link active" href="./"><span>⌂</span><small>Início</small></a>
-  <button class="bottom-link" type="button" data-bottom-category="filmes"><span>▣</span><small>Filmes</small></button>
-  <button class="bottom-link" type="button" data-bottom-category="series"><span>▤</span><small>Séries</small></button>
-  <a class="bottom-link" href="#discovery-grid"><span>⌕</span><small>Explorar</small></a>
-  <a class="bottom-link" href="#biblioteca"><span>♡</span><small>Minha lista</small></a>
+  <a class="bottom-link active" href="./"><i data-lucide="house" aria-hidden="true"></i><small>Início</small></a>
+  <button class="bottom-link" type="button" data-bottom-category="filmes"><i data-lucide="clapperboard" aria-hidden="true"></i><small>Filmes</small></button>
+  <button class="bottom-link" type="button" data-bottom-category="series"><i data-lucide="tv" aria-hidden="true"></i><small>Séries</small></button>
+  <button class="bottom-link" type="button" data-bottom-category="desenhos"><i data-lucide="shapes" aria-hidden="true"></i><small>Desenhos</small></button>
+  <a class="bottom-link" href="#discovery-grid"><i data-lucide="compass" aria-hidden="true"></i><small>Explorar</small></a>
+  <a class="bottom-link" href="#biblioteca"><i data-lucide="heart" aria-hidden="true"></i><small>Minha lista</small></a>
 </nav>
 <footer>OIO MEDIA <span>•</span> Acesse somente conteúdos que você tenha autorização para usar.</footer>
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
 <script src="./drive-buscas-adapter.js?v=1.2.0" defer></script>
-<script src="./player.js?v=1.1.3.14" defer></script>
+<script src="./player.js?v=1.1.3.15" defer></script>
 <script src="./cinematic-ui.js?v=1.0.1" defer></script>
 <script>if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));</script>
 </body>
