@@ -11,7 +11,10 @@
     "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-007.md",
     "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-008.md",
     "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-009.md",
-    "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-010.md"
+    "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-010.md",
+    "https://raw.githubusercontent.com/detiillimichel-max/Drive-buscas-/main/lotes/lote-011.md",
+    "https://raw.githubusercontent.com/detiillimichel-max/Drive-buscas-/main/lotes/lote-012.md",
+    "https://raw.githubusercontent.com/detiillimichel-max/Drive-buscas-/main/lotes/lote-013.md"
   ];
 
   function extractSourceId(url) {
@@ -27,6 +30,8 @@
     const value = line.trim();
     if (/^filmes?(?:\s+drive)?$/i.test(value)) return "filmes";
     if (/^s[eé]ries?$/i.test(value)) return "series";
+    if (/^desenhos?(?:\s+animados?)?$/i.test(value)) return "desenhos";
+    if (/^document[aá]rios?$/i.test(value)) return "documentarios";
     if (/^s[eé]rie\s+/i.test(value)) return "series";
     if (/^filme\s+/i.test(value)) return "filmes";
     return current;
