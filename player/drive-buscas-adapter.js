@@ -14,7 +14,8 @@
     "https://raw.githubusercontent.com/detiillimichel-max/OIO-SEARCH-ENGINE/main/lote-010.md",
     "https://raw.githubusercontent.com/detiillimichel-max/Drive-buscas-/main/lotes/lote-011.md",
     "https://raw.githubusercontent.com/detiillimichel-max/Drive-buscas-/main/lotes/lote-012.md",
-    "https://raw.githubusercontent.com/detiillimichel-max/Drive-buscas-/main/lotes/lote-013.md"
+    "https://raw.githubusercontent.com/detiillimichel-max/Drive-buscas-/main/lotes/lote-013.md",
+    "https://raw.githubusercontent.com/detiillimichel-max/Drive-buscas-/main/lotes/lote-014.md"
   ];
 
   function extractSourceId(url) {
