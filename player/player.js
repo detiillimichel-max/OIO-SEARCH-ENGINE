@@ -79,8 +79,19 @@ function mergeProvenance(target, incoming) {
   target.sources = Array.from(new Set([...values(target.sources), target.source, ...values(incoming.sources), incoming.source].filter(Boolean).map(String)));
   target.origin_lots = Array.from(new Set([...values(target.origin_lots), target.origin_lot, ...values(incoming.origin_lots), incoming.origin_lot].filter(Boolean).map(String)));
   target.duplicate_count = Number(target.duplicate_count || 0) + Number(incoming.duplicate_count || 0) + 1;
-  if ((!target.title || /^(?:conteúdo sem título|vídeo sem título|sem título)$/i.test(target.title)) &&
-      incoming.title && !/^(?:conteúdo sem título|vídeo sem título|sem título)$/i.test(incoming.title)) target.title = incoming.title;
+
+  // Preserva todos os nomes encontrados para que a pesquisa não perca
+  // um título quando o mesmo arquivo aparece em mais de um lote.
+  const validTitles = [...values(target.search_titles), target.title, ...values(incoming.search_titles), incoming.title]
+    .filter(value => value && !/^(?:conteúdo sem título|vídeo sem título|sem título)$/i.test(String(value).trim()))
+    .map(value => String(value).trim());
+  target.search_titles = Array.from(new Set(validTitles));
+
+  const currentTitle = String(target.title || "").trim();
+  const incomingTitle = String(incoming.title || "").trim();
+  if ((!currentTitle || /^(?:conteúdo sem título|vídeo sem título|sem título)$/i.test(currentTitle)) && incomingTitle) {
+    target.title = incomingTitle;
+  }
 }
 function showDriveFallback(url, label = "Abrir no Google Drive") {
   const link = document.createElement("a");
@@ -176,7 +187,7 @@ function render() {
     // Uma pesquisa digitada sempre consulta a biblioteca unificada inteira,
     // mesmo que uma aba de categoria estivesse selecionada anteriormente.
     const categoryOk = Boolean(searchTerm) || activeCategory === "todos" || item.category === activeCategory;
-    const text = normalizeSearchText([item.title,item.name,item.filename,item.fileName,item.folder_title,item.description,item.category,item.kind,item.source,item.origin_lot,item.season,item.episode,...(item.tags||[])].join(" "));
+    const text = normalizeSearchText([item.title,...(item.search_titles||[]),item.name,item.filename,item.fileName,item.folder_title,item.description,item.category,item.kind,item.source,item.origin_lot,item.season,item.episode,...(item.tags||[])].join(" "));
     const terms = searchTerm.split(" ").filter(Boolean);
     return categoryOk && terms.every(term => text.includes(term));
   });
