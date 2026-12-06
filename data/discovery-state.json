@@ -1,7 +1,7 @@
 {
-  "runs": 14,
-  "provider_rotation": 14,
-  "last_run_at": "2026-12-05T08:10:30.636505+00:00",
+  "runs": 15,
+  "provider_rotation": 15,
+  "last_run_at": "2026-12-06T07:54:43.449432+00:00",
   "last_new_candidates": 0,
   "last_total_candidates": 587,
   "last_successful_provider_checks": 2
