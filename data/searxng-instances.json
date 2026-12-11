@@ -1,75 +1,15 @@
 {
   "project": "OIO-SEARCH-ENGINE",
-  "generated_at": "2026-12-10T22:55:20.241910+00:00",
+  "generated_at": "2026-12-11T23:39:41.433718+00:00",
   "source": "https://searx.space/data/instances.json",
   "tested": 30,
   "online_json": 0,
   "instances": [
     {
-      "url": "https://anonsearch.win",
-      "checked_at": "2026-12-10T22:55:16.984536+00:00",
-      "http_status": 429,
-      "response_ms": 109,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://libresearch.space",
-      "checked_at": "2026-12-10T22:55:17.492170+00:00",
-      "http_status": 200,
-      "response_ms": 119,
-      "json_search": false,
-      "results_count": 0,
-      "status": "json_disabled_or_blocked",
-      "error": null
-    },
-    {
-      "url": "https://search.chocolatemoo53.com",
-      "checked_at": "2026-12-10T22:55:18.735501+00:00",
-      "http_status": 200,
-      "response_ms": 157,
-      "json_search": false,
-      "results_count": 0,
-      "status": "json_disabled_or_blocked",
-      "error": null
-    },
-    {
-      "url": "https://baresearch.org",
-      "checked_at": "2026-12-10T22:55:16.986495+00:00",
-      "http_status": 200,
-      "response_ms": 167,
-      "json_search": false,
-      "results_count": 0,
-      "status": "json_disabled_or_blocked",
-      "error": null
-    },
-    {
-      "url": "https://search.femboy.ad",
-      "checked_at": "2026-12-10T22:55:19.034340+00:00",
-      "http_status": 429,
-      "response_ms": 210,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://search.jeremyh.xyz",
-      "checked_at": "2026-12-10T22:55:19.595799+00:00",
-      "http_status": 200,
-      "response_ms": 215,
-      "json_search": false,
-      "results_count": 0,
-      "status": "json_disabled_or_blocked",
-      "error": null
-    },
-    {
       "url": "https://search.dnslister.com",
-      "checked_at": "2026-12-10T22:55:18.757327+00:00",
+      "checked_at": "2026-12-11T23:39:39.193951+00:00",
       "http_status": 429,
-      "response_ms": 276,
+      "response_ms": 141,
       "json_search": false,
       "results_count": 0,
       "status": "http_error",
@@ -77,69 +17,19 @@
     },
     {
       "url": "https://sear.lurx.net",
-      "checked_at": "2026-12-10T22:55:18.116114+00:00",
+      "checked_at": "2026-12-11T23:39:38.696294+00:00",
       "http_status": 429,
-      "response_ms": 277,
+      "response_ms": 164,
       "json_search": false,
       "results_count": 0,
       "status": "http_error",
       "error": "HTTP 429"
     },
     {
-      "url": "https://search.im-in.space",
-      "checked_at": "2026-12-10T22:55:19.245454+00:00",
-      "http_status": 429,
-      "response_ms": 350,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://search.banke.cloud",
-      "checked_at": "2026-12-10T22:55:18.383567+00:00",
-      "http_status": 429,
-      "response_ms": 351,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://search.einfachzocken.eu",
-      "checked_at": "2026-12-10T22:55:18.893501+00:00",
-      "http_status": 429,
-      "response_ms": 353,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://search.lumy.live",
-      "checked_at": "2026-12-10T22:55:19.811373+00:00",
-      "http_status": 429,
-      "response_ms": 362,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://paulgo.io",
-      "checked_at": "2026-12-10T22:55:17.745307+00:00",
-      "http_status": 429,
-      "response_ms": 370,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://search.inetol.net",
-      "checked_at": "2026-12-10T22:55:19.455043+00:00",
+      "url": "https://search.chocolatemoo53.com",
+      "checked_at": "2026-12-11T23:39:38.991738+00:00",
       "http_status": 200,
-      "response_ms": 375,
+      "response_ms": 202,
       "json_search": false,
       "results_count": 0,
       "status": "json_disabled_or_blocked",
@@ -147,149 +37,39 @@
     },
     {
       "url": "https://search.mizuki.st",
-      "checked_at": "2026-12-10T22:55:19.858386+00:00",
+      "checked_at": "2026-12-11T23:39:41.093085+00:00",
       "http_status": 429,
-      "response_ms": 382,
+      "response_ms": 227,
       "json_search": false,
       "results_count": 0,
       "status": "http_error",
       "error": "HTTP 429"
     },
     {
-      "url": "https://search.minus27315.dev",
-      "checked_at": "2026-12-10T22:55:19.831277+00:00",
-      "http_status": 429,
-      "response_ms": 392,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://find.xenorio.xyz",
-      "checked_at": "2026-12-10T22:55:17.094029+00:00",
-      "http_status": 429,
-      "response_ms": 397,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://search.hbubli.cc",
-      "checked_at": "2026-12-10T22:55:19.053564+00:00",
-      "http_status": 429,
-      "response_ms": 401,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://failsearx.culturanerd.it",
-      "checked_at": "2026-12-10T22:55:16.987275+00:00",
-      "http_status": 429,
-      "response_ms": 417,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://grep.vim.wtf",
-      "checked_at": "2026-12-10T22:55:17.154619+00:00",
-      "http_status": 429,
-      "response_ms": 417,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://kantan.cat",
-      "checked_at": "2026-12-10T22:55:17.405361+00:00",
-      "http_status": 429,
-      "response_ms": 509,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://search.liuzj.net",
-      "checked_at": "2026-12-10T22:55:19.673298+00:00",
-      "http_status": 429,
-      "response_ms": 559,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://search.incyberia.net",
-      "checked_at": "2026-12-10T22:55:19.247367+00:00",
-      "http_status": 429,
-      "response_ms": 610,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://search.anoni.net",
-      "checked_at": "2026-12-10T22:55:18.278654+00:00",
-      "http_status": 403,
-      "response_ms": 620,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 403"
-    },
-    {
-      "url": "https://search.catboy.house",
-      "checked_at": "2026-12-10T22:55:18.393665+00:00",
-      "http_status": 429,
-      "response_ms": 659,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://opnxng.com",
-      "checked_at": "2026-12-10T22:55:17.572373+00:00",
-      "http_status": 429,
-      "response_ms": 705,
-      "json_search": false,
-      "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://auth.seddens.net/?rd=https://search.seddens.net",
-      "checked_at": "2026-12-10T22:55:16.985548+00:00",
+      "url": "https://baresearch.org",
+      "checked_at": "2026-12-11T23:39:37.334235+00:00",
       "http_status": 200,
-      "response_ms": 759,
+      "response_ms": 243,
       "json_search": false,
       "results_count": 0,
       "status": "json_disabled_or_blocked",
       "error": null
     },
     {
-      "url": "https://oziway.net",
-      "checked_at": "2026-12-10T22:55:17.611520+00:00",
-      "http_status": 429,
-      "response_ms": 771,
+      "url": "https://libresearch.space",
+      "checked_at": "2026-12-11T23:39:38.134850+00:00",
+      "http_status": 200,
+      "response_ms": 277,
       "json_search": false,
       "results_count": 0,
-      "status": "http_error",
-      "error": "HTTP 429"
+      "status": "json_disabled_or_blocked",
+      "error": null
     },
     {
-      "url": "https://search.ethibox.fr",
-      "checked_at": "2026-12-10T22:55:18.899594+00:00",
+      "url": "https://anonsearch.win",
+      "checked_at": "2026-12-11T23:39:37.332758+00:00",
       "http_status": 429,
-      "response_ms": 773,
+      "response_ms": 279,
       "json_search": false,
       "results_count": 0,
       "status": "http_error",
@@ -297,13 +77,233 @@
     },
     {
       "url": "https://priv.au",
-      "checked_at": "2026-12-10T22:55:17.914858+00:00",
+      "checked_at": "2026-12-11T23:39:38.412016+00:00",
       "http_status": 429,
-      "response_ms": 842,
+      "response_ms": 284,
       "json_search": false,
       "results_count": 0,
       "status": "http_error",
       "error": "HTTP 429"
+    },
+    {
+      "url": "https://search.lumy.live",
+      "checked_at": "2026-12-11T23:39:40.668194+00:00",
+      "http_status": 429,
+      "response_ms": 439,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://search.jeremyh.xyz",
+      "checked_at": "2026-12-11T23:39:40.375506+00:00",
+      "http_status": 200,
+      "response_ms": 473,
+      "json_search": false,
+      "results_count": 0,
+      "status": "json_disabled_or_blocked",
+      "error": null
+    },
+    {
+      "url": "https://failsearx.culturanerd.it",
+      "checked_at": "2026-12-11T23:39:37.334919+00:00",
+      "http_status": 429,
+      "response_ms": 474,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://search.femboy.ad",
+      "checked_at": "2026-12-11T23:39:39.482592+00:00",
+      "http_status": 429,
+      "response_ms": 499,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://search.anoni.net",
+      "checked_at": "2026-12-11T23:39:38.781074+00:00",
+      "http_status": 403,
+      "response_ms": 544,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://find.xenorio.xyz",
+      "checked_at": "2026-12-11T23:39:37.578158+00:00",
+      "http_status": 429,
+      "response_ms": 566,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://search.im-in.space",
+      "checked_at": "2026-12-11T23:39:39.920066+00:00",
+      "http_status": 429,
+      "response_ms": 576,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://paulgo.io",
+      "checked_at": "2026-12-11T23:39:38.409525+00:00",
+      "http_status": 429,
+      "response_ms": 582,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://search.minus27315.dev",
+      "checked_at": "2026-12-11T23:39:40.848786+00:00",
+      "http_status": 429,
+      "response_ms": 584,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://search.einfachzocken.eu",
+      "checked_at": "2026-12-11T23:39:39.325844+00:00",
+      "http_status": 429,
+      "response_ms": 593,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://search.hbubli.cc",
+      "checked_at": "2026-12-11T23:39:39.771671+00:00",
+      "http_status": 429,
+      "response_ms": 593,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://grep.vim.wtf",
+      "checked_at": "2026-12-11T23:39:37.612493+00:00",
+      "http_status": 429,
+      "response_ms": 596,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://kantan.cat",
+      "checked_at": "2026-12-11T23:39:37.809641+00:00",
+      "http_status": 429,
+      "response_ms": 599,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://search.banke.cloud",
+      "checked_at": "2026-12-11T23:39:38.860769+00:00",
+      "http_status": 429,
+      "response_ms": 621,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://search.liuzj.net",
+      "checked_at": "2026-12-11T23:39:40.497038+00:00",
+      "http_status": 429,
+      "response_ms": 676,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://search.incyberia.net",
+      "checked_at": "2026-12-11T23:39:39.981828+00:00",
+      "http_status": 429,
+      "response_ms": 686,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://oziway.net",
+      "checked_at": "2026-12-11T23:39:38.209129+00:00",
+      "http_status": 429,
+      "response_ms": 717,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://search.inetol.net",
+      "checked_at": "2026-12-11T23:39:40.365588+00:00",
+      "http_status": 200,
+      "response_ms": 727,
+      "json_search": false,
+      "results_count": 0,
+      "status": "json_disabled_or_blocked",
+      "error": null
+    },
+    {
+      "url": "https://auth.seddens.net/?rd=https://search.seddens.net",
+      "checked_at": "2026-12-11T23:39:37.333702+00:00",
+      "http_status": 200,
+      "response_ms": 800,
+      "json_search": false,
+      "results_count": 0,
+      "status": "json_disabled_or_blocked",
+      "error": null
+    },
+    {
+      "url": "https://search.catboy.house",
+      "checked_at": "2026-12-11T23:39:38.926643+00:00",
+      "http_status": 429,
+      "response_ms": 844,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://search.ethibox.fr",
+      "checked_at": "2026-12-11T23:39:39.336032+00:00",
+      "http_status": 429,
+      "response_ms": 1039,
+      "json_search": false,
+      "results_count": 0,
+      "status": "http_error",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://opnxng.com",
+      "checked_at": "2026-12-11T23:39:38.145033+00:00",
+      "http_status": null,
+      "response_ms": null,
+      "json_search": false,
+      "results_count": 0,
+      "status": "connection_error",
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     }
   ],
   "notes": [
