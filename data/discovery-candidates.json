@@ -1,10 +1,1659 @@
 {
   "schema_version": 1,
   "project": "OIO-SEARCH-ENGINE",
-  "updated_at": "2026-12-18T05:41:41.062336+00:00",
-  "total_candidates": 587,
-  "new_candidates_this_run": 0,
+  "updated_at": "2026-12-19T05:31:08.291431+00:00",
+  "total_candidates": 684,
+  "new_candidates_this_run": 97,
   "items": [
+    {
+      "id": "0B2ARaiy0tDQGfjF2QVdGTUUyS05qYnVIaXZRN05zUTk2bWZDM3RZY2dlNVhINmdmQ3BicWs",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B2ARaiy0tDQGfjF2QVdGTUUyS05qYnVIaXZRN05zUTk2bWZDM3RZY2dlNVhINmdmQ3BicWs",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700789+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261210034713",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B29jBY5njVIKSllCM1A5WGx5RWM",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B29jBY5njVIKSllCM1A5WGx5RWM",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700767+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261202060853",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B279zYzmTSk3ZHhmZ3NpQWVRYTA",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B279zYzmTSk3ZHhmZ3NpQWVRYTA",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700755+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261203170328",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B254kHy-DIioMTVNdk4ydDVNLUE",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B254kHy-DIioMTVNdk4ydDVNLUE",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700743+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261213091811",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B20oZYmnqgmkfjBTbHFNUDltTmtiVGlEcEo0VkJ2SWp2N0UtWjVJTE5reWhqakNQNkFlV1E",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B20oZYmnqgmkfjBTbHFNUDltTmtiVGlEcEo0VkJ2SWp2N0UtWjVJTE5reWhqakNQNkFlV1E",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700730+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261212024925",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B20-NsxwAp-yN2U4ODg5ZjEtYjk5OC00ZmRiLWI3YjYtMDZiZGZiNzI3NmM4",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B20-NsxwAp-yN2U4ODg5ZjEtYjk5OC00ZmRiLWI3YjYtMDZiZGZiNzI3NmM4",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700718+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261211103604",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B2-odYyvB1PuVm93NTMtaXVCYzQ",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B2-odYyvB1PuVm93NTMtaXVCYzQ",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700703+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261212050928",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1ZrHCHHV3-wM2YzZGI5NGEtMGJmZC00NzVmLThjYmUtODAxZjQzOWFhNjQ2",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1ZrHCHHV3-wM2YzZGI5NGEtMGJmZC00NzVmLThjYmUtODAxZjQzOWFhNjQ2",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700688+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261204150358",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1WxnPJLFTVXbmFnX1NRTFUtcm8",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1WxnPJLFTVXbmFnX1NRTFUtcm8",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700675+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261211112105",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1wQ6T5I3eBVY25RRkxpSk4yWms",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1wQ6T5I3eBVY25RRkxpSk4yWms",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700663+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261201100812",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1wQ6T5I3eBVMDE1WmR3SFlVbzg",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1wQ6T5I3eBVMDE1WmR3SFlVbzg",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700644+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261209052158",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1vihqXw_Ly2MVlrdkh4aUYyODg",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1vihqXw_Ly2MVlrdkh4aUYyODg",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700629+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261205103425",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1UA8IBJZcx-R3VoV2RvX0hQZFU",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1UA8IBJZcx-R3VoV2RvX0hQZFU",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700618+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261210183609",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1U3C-68qrPrZWh6T1J4eUJfRHM",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1U3C-68qrPrZWh6T1J4eUJfRHM",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700605+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261209051732",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1sIDe3FWIY6WmZ2cjFuNTUzQmM",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1sIDe3FWIY6WmZ2cjFuNTUzQmM",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700593+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261213132924",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1q92VjW23dTQWR4cThKY1EtYzg",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1q92VjW23dTQWR4cThKY1EtYzg",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700581+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261209013947",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1q92VjW23dTaWxnLVdVbm80dVE",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1q92VjW23dTaWxnLVdVbm80dVE",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700568+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261209022855",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1Q5aNyRtgYsfnE4Q2c1MWtxazZkN0ExLUt0ZjNrQ2QxS0ZYdFdiMTlUUi0wQmpDWlNhZW8",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1Q5aNyRtgYsfnE4Q2c1MWtxazZkN0ExLUt0ZjNrQ2QxS0ZYdFdiMTlUUi0wQmpDWlNhZW8",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700552+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261212060742",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1ph_AD9Bf8wZVZZOXd2czBIb2M",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1ph_AD9Bf8wZVZZOXd2czBIb2M",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700539+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261211012826",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1ph_AD9Bf8wVnlFb0owcmo4YWc",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1ph_AD9Bf8wVnlFb0owcmo4YWc",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700527+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261205073842",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1Oix_zpMTZEU3hxNU5fbFRaSGc",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1Oix_zpMTZEU3hxNU5fbFRaSGc",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700515+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261206053835",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1Oix_zpMTZEN2JJSlNOYjhLLVE",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1Oix_zpMTZEN2JJSlNOYjhLLVE",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700503+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261213094543",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1NZwlheogXrfkMtTkw5NC11Q2dVeDNXQTZFbWpUWVN6LWZ6blp6c1cyOVkxb3BKbHlRLVU",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1NZwlheogXrfkMtTkw5NC11Q2dVeDNXQTZFbWpUWVN6LWZ6blp6c1cyOVkxb3BKbHlRLVU",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700491+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261212060133",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1m2nALk7KMQflFnRm5YWWg2OEN4NDNHU2ZYbGRwZjZWX3NTMUl5RWgzNjN2NjVsXzl2Unc",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1m2nALk7KMQflFnRm5YWWg2OEN4NDNHU2ZYbGRwZjZWX3NTMUl5RWgzNjN2NjVsXzl2Unc",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700476+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261214075335",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1lXkO6-wvEEfnlrQ0otQWpaNkdIWXRqc0tNS3VsNWpOVXBNNm5hUnA5XzNweVU3Ri1YdWc",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1lXkO6-wvEEfnlrQ0otQWpaNkdIWXRqc0tNS3VsNWpOVXBNNm5hUnA5XzNweVU3Ri1YdWc",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700461+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261205131306",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1l_bJhMW9dmb0VLT0RCU3BPNlU",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1l_bJhMW9dmb0VLT0RCU3BPNlU",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700449+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261201095658",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1K3c8vh7NYIdy1GMHg5TUt4Mkk",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1K3c8vh7NYIdy1GMHg5TUt4Mkk",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700437+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261206133917",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1H9ZzM72VL6UW5zYk5hdGVUZ3M",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1H9ZzM72VL6UW5zYk5hdGVUZ3M",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700422+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261203023151",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1dmBAGdbX6vT3l1RTJSLXdHZDA",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1dmBAGdbX6vT3l1RTJSLXdHZDA",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700410+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261210094444",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1dmBAGdbX6vSHpXSUhkekdjMGc",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1dmBAGdbX6vSHpXSUhkekdjMGc",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700398+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261202042535",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1dmBAGdbX6vb2UydWVHUDZoVTA",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1dmBAGdbX6vb2UydWVHUDZoVTA",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700386+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261205010127",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B1aTGVsyMoQca01kZzQ5MWJFWE0",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B1aTGVsyMoQca01kZzQ5MWJFWE0",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700374+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261209104919",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B19MJ-jFLoYLaHpobmEzUmltS1k",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B19MJ-jFLoYLaHpobmEzUmltS1k",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700362+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261209053931",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B19LLjk2RMjfWUJvd3NJSjYzbEk",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B19LLjk2RMjfWUJvd3NJSjYzbEk",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700349+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261203051753",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B15Qt3uvmAbpS1ZQQXRJcXVJMm8",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B15Qt3uvmAbpS1ZQQXRJcXVJMm8",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700335+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261214073441",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B15DypnGqB_2VjZtWi1LVFpuYlk",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B15DypnGqB_2VjZtWi1LVFpuYlk",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700318+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261213101319",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0ZqgAcYvOAAbzFGX2plMlB5U3M",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0ZqgAcYvOAAbzFGX2plMlB5U3M",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700306+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261211172357",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0YGDmK_hvESYVU2R3RWQ09QdVk",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0YGDmK_hvESYVU2R3RWQ09QdVk",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700290+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261210132113",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0y-F28heKVPWFFSX01jZlFtM1k",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0y-F28heKVPWFFSX01jZlFtM1k",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700279+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261213215433",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0Wo3ySiOuRqRXM4MTZCVlFzTlE",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0Wo3ySiOuRqRXM4MTZCVlFzTlE",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700268+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261210191514",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0w75pZXriqgRnU3cE1kUk5xS1U",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0w75pZXriqgRnU3cE1kUk5xS1U",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700256+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261202201635",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0TL3wR-hpWAZGs2c3VZNHpWN2s",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0TL3wR-hpWAZGs2c3VZNHpWN2s",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700244+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261211040625",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0sqGkR3ajl4eGNzbVVQY0p1SzQ",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0sqGkR3ajl4eGNzbVVQY0p1SzQ",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700232+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261214074528",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0rysyvEp_i5ajlCcWpWX25hemM",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0rysyvEp_i5ajlCcWpWX25hemM",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700219+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261205164109",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0OSlabTICL3fjNGQ3pSLXNIVUZmWmJwR3U0X2oydlNjRG5wT3R3WlpOeXVxS0FtNUhGazA",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0OSlabTICL3fjNGQ3pSLXNIVUZmWmJwR3U0X2oydlNjRG5wT3R3WlpOeXVxS0FtNUhGazA",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700207+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261212114832",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0NU3E2gPTbSdTQxZ2Q1SmdPTjA",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0NU3E2gPTbSdTQxZ2Q1SmdPTjA",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700195+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261208200246",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0MBRAHSbtZhY25hUnFJVEdweUk",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0MBRAHSbtZhY25hUnFJVEdweUk",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700182+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261213041157",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0kmfUIJw3PjYmt0TUdwTi1GMW8",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0kmfUIJw3PjYmt0TUdwTi1GMW8",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700164+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261206115718",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0IYu0cZnplqflhWSWZqczB0VVpfejlaN3Azek1IWGxZdlRzT0Ita0pTMDc2U0hBSzY2Q1k",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0IYu0cZnplqflhWSWZqczB0VVpfejlaN3Azek1IWGxZdlRzT0Ita0pTMDc2U0hBSzY2Q1k",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700151+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261214075248",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0HLNfXBj3vPZS13R2lDX2JkdFE",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0HLNfXBj3vPZS13R2lDX2JkdFE",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700135+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261208171459",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0HB08a-a9MbVGJDX0hPSHhETnc",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0HB08a-a9MbVGJDX0hPSHhETnc",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700123+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261205162302",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0gAgJuHcD5dRFBlOWg1cVQxQk0",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0gAgJuHcD5dRFBlOWg1cVQxQk0",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700111+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261210025721",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0FuuqzPDGURTUg4MHEtVGxkZ0k",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0FuuqzPDGURTUg4MHEtVGxkZ0k",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700099+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261202140130",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0F7sjwiBOq9QXl4T1JXT0VLS1k",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0F7sjwiBOq9QXl4T1JXT0VLS1k",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700075+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261206084705",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0F7sjwiBOq9NkxxNVNYT0lBWmc",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0F7sjwiBOq9NkxxNVNYT0lBWmc",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700063+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261212043926",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0F7sjwiBOq9aVBfQWdSRUpOaWM",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0F7sjwiBOq9aVBfQWdSRUpOaWM",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700051+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261209044957",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0EtR95WGj5_bVV4OUNnR19FbXM",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0EtR95WGj5_bVV4OUNnR19FbXM",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700039+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261209114138",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0dl8HN73ntMU2V3dDhBNEY5WW8",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0dl8HN73ntMU2V3dDhBNEY5WW8",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700025+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261206175108",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0dj4UTmMPXVaU9KQS15ZmkyU1E",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0dj4UTmMPXVaU9KQS15ZmkyU1E",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.700012+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261209231732",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0Cf2wKh_FkqfkFCU3F6dmpjNVlSUC1EbkFTYzBuclBiR1FKaG4xRUJBWkk0Z2d2aFdsSzQ",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0Cf2wKh_FkqfkFCU3F6dmpjNVlSUC1EbkFTYzBuclBiR1FKaG4xRUJBWkk0Z2d2aFdsSzQ",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699996+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261211140636",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0B-E3nJe3a6cXNxelVsaHpXOTA",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0B-E3nJe3a6cXNxelVsaHpXOTA",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699947+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261208035714",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B0Analq0K9UEcGpLMVZPbThvRkU",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B0Analq0K9UEcGpLMVZPbThvRkU",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699932+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261211044601",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B091VTroX79wbVdvczREcmlpUmM",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B091VTroX79wbVdvczREcmlpUmM",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699920+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261204122422",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B081q7t8SvDhdTE2b1J6cUJ0eEU",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B081q7t8SvDhdTE2b1J6cUJ0eEU",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699908+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261205035718",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B062SEIc2ES3YXg2ZGFiaEhzbjQ",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B062SEIc2ES3YXg2ZGFiaEhzbjQ",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699895+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261204203218",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B062SEIc2ES3YjhzUE5yOW9oVVk",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B062SEIc2ES3YjhzUE5yOW9oVVk",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699883+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261208194005",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B062SEIc2ES3WXl5eTdJNmNqYTA",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B062SEIc2ES3WXl5eTdJNmNqYTA",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699868+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261204221018",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B062SEIc2ES3WGNhTDY0NkZXQkE",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B062SEIc2ES3WGNhTDY0NkZXQkE",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699856+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261204221703",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B062SEIc2ES3UXJUSW1WZ2JPa1k",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B062SEIc2ES3UXJUSW1WZ2JPa1k",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699844+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261204221152",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B062SEIc2ES3UXFOUmozT0V6YkE",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B062SEIc2ES3UXFOUmozT0V6YkE",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699832+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261204220420",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B062SEIc2ES3U1BLQTdaU3l0eEU",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B062SEIc2ES3U1BLQTdaU3l0eEU",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699820+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261204221957",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B062SEIc2ES3SG01SGFFZGdWWVU",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B062SEIc2ES3SG01SGFFZGdWWVU",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699807+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261204221636",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B062SEIc2ES3RklHZ0ZZRGNjMzQ",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B062SEIc2ES3RklHZ0ZZRGNjMzQ",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699792+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261208200907",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B062SEIc2ES3OGl0WkV1Rlg0TXM",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B062SEIc2ES3OGl0WkV1Rlg0TXM",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699779+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261204221942",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B062SEIc2ES3MXhMb0NiM0hvWms",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B062SEIc2ES3MXhMb0NiM0hvWms",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699767+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261204220124",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B062SEIc2ES3alZLa0hQYVA4cFU",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B062SEIc2ES3alZLa0hQYVA4cFU",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699754+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261204213608",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B04TMsr78JedcnhMOEI1UUo4MkU",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B04TMsr78JedcnhMOEI1UUo4MkU",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699741+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261201155236",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B04PwxrQhykkdHlNYkp5TmZvZVE",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B04PwxrQhykkdHlNYkp5TmZvZVE",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699729+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261202005432",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-Z0o4q3l4V_fkpwZzcweElaNWp6YkthOU8tTHZkQVFqVl9oR3QtdXlVUmtjbTRXbGdJZUE",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-Z0o4q3l4V_fkpwZzcweElaNWp6YkthOU8tTHZkQVFqVl9oR3QtdXlVUmtjbTRXbGdJZUE",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699716+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261201120525",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-YcNqi4BvjxQmp2Sl9sSTRnOEk",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-YcNqi4BvjxQmp2Sl9sSTRnOEk",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699702+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261202164634",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-vDWZq5HXZMdHFZNWhvZ1F3QVU",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-vDWZq5HXZMdHFZNWhvZ1F3QVU",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699689+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261211232804",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-Tzvy2OsZQATjN2ZGVIVnpEcjg",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-Tzvy2OsZQATjN2ZGVIVnpEcjg",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699662+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261206150222",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-sx_4eW-B5hZExRcmxrVk1vNE0",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-sx_4eW-B5hZExRcmxrVk1vNE0",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699649+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261210160800",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-qEHQ8ty1WXUXNGVDFnSVlTemM",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-qEHQ8ty1WXUXNGVDFnSVlTemM",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699636+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261204182852",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-PCGmSgAmgMUno2REVzLUlUTkE",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-PCGmSgAmgMUno2REVzLUlUTkE",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699622+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261203113847",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-OsC3rc5HSSMGU0N3V4SUx0aHM",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-OsC3rc5HSSMGU0N3V4SUx0aHM",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699609+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261202101758",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-MrZefklWSjcHBMUWhkeV9XbkE",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-MrZefklWSjcHBMUWhkeV9XbkE",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699597+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261210091612",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-jnwDa1o5IKM1lWTHBwVzBQNGM",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-jnwDa1o5IKM1lWTHBwVzBQNGM",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699582+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261212120149",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-hh64cWVdJRR01NZmIwbUlkQU0",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-hh64cWVdJRR01NZmIwbUlkQU0",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699567+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261210190550",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-CqyfKp5kZkeTgyVFg2eUU2cW8",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-CqyfKp5kZkeTgyVFg2eUU2cW8",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699551+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261203075233",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-CDeyO633HTdHR5b0g5OE9VTkU",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-CDeyO633HTdHR5b0g5OE9VTkU",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699536+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261203092447",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-An01_LPrklTHh6UTlocHk2T0E",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-An01_LPrklTHh6UTlocHk2T0E",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699522+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261214075734",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-7eUQc524abfkdkeHJVLWJxUi0tZW5OalB1alhfMTVjV2d6OEEyOXhpYnRqWm5laUN1MjA",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-7eUQc524abfkdkeHJVLWJxUi0tZW5OalB1alhfMTVjV2d6OEEyOXhpYnRqWm5laUN1MjA",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699492+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261206115918",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-68GN6JM0GAdUNsYmthWUI0eXM",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-68GN6JM0GAdUNsYmthWUI0eXM",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699475+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261202010229",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-3Ly1kWpzg8Z3BJbFkwNnZfTFU",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-3Ly1kWpzg8Z3BJbFkwNnZfTFU",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699457+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261205092406",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-1gXUt0uksoUXJGN1BVU3RoNlE",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-1gXUt0uksoUXJGN1BVU3RoNlE",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699435+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261205063035",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
+    {
+      "id": "0B-1gXUt0uksobjliWnhLeXhONjQ",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/0B-1gXUt0uksobjliWnhLeXhONjQ",
+      "source": "public_index",
+      "access_status": "unverified",
+      "publication_status": "candidate_only",
+      "discovered_at": "2026-12-19T05:30:37.699391+00:00",
+      "authorized": false,
+      "playback_ready": false,
+      "index": "CC-MAIN-2026-51",
+      "capture_timestamp": "20261213221401",
+      "mime": "text/html",
+      "discovery_methods": [
+        "commoncrawl:folders"
+      ]
+    },
     {
       "id": "0B9_91vL-m86zRGRralVPek9taDA",
       "kind": "folder",
@@ -1889,7 +3538,6 @@
       "capture_timestamp": "20261119064559",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1907,7 +3555,6 @@
       "capture_timestamp": "20261117030158",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1925,7 +3572,6 @@
       "capture_timestamp": "20261110194446",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1943,7 +3589,6 @@
       "capture_timestamp": "20261111015136",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1961,7 +3606,6 @@
       "capture_timestamp": "20261115202320",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1979,7 +3623,6 @@
       "capture_timestamp": "20261117152510",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1997,7 +3640,6 @@
       "capture_timestamp": "20261108215446",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2015,7 +3657,6 @@
       "capture_timestamp": "20261113123946",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2033,7 +3674,6 @@
       "capture_timestamp": "20261118214421",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2051,7 +3691,6 @@
       "capture_timestamp": "20261111142508",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2069,7 +3708,6 @@
       "capture_timestamp": "20261112030423",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2087,7 +3725,6 @@
       "capture_timestamp": "20261111143042",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2105,7 +3742,6 @@
       "capture_timestamp": "20261109184307",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2123,7 +3759,6 @@
       "capture_timestamp": "20261108121149",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2141,7 +3776,6 @@
       "capture_timestamp": "20261118195316",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2159,7 +3793,6 @@
       "capture_timestamp": "20261118184827",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2177,7 +3810,6 @@
       "capture_timestamp": "20261118155836",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2195,7 +3827,6 @@
       "capture_timestamp": "20261111111008",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2213,7 +3844,6 @@
       "capture_timestamp": "20261115050130",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2231,7 +3861,6 @@
       "capture_timestamp": "20261115041156",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2249,7 +3878,6 @@
       "capture_timestamp": "20261117091915",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2267,7 +3895,6 @@
       "capture_timestamp": "20261111200734",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2285,7 +3912,6 @@
       "capture_timestamp": "20261108214039",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2303,7 +3929,6 @@
       "capture_timestamp": "20261106232620",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2321,7 +3946,6 @@
       "capture_timestamp": "20261107174726",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2339,7 +3963,6 @@
       "capture_timestamp": "20261109075254",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2357,7 +3980,6 @@
       "capture_timestamp": "20261109091840",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2375,7 +3997,6 @@
       "capture_timestamp": "20261116082247",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2393,7 +4014,6 @@
       "capture_timestamp": "20261115103705",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2411,7 +4031,6 @@
       "capture_timestamp": "20261108090856",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2429,7 +4048,6 @@
       "capture_timestamp": "20261113062634",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2447,7 +4065,6 @@
       "capture_timestamp": "20261110171029",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2465,7 +4082,6 @@
       "capture_timestamp": "20261112180609",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2483,7 +4099,6 @@
       "capture_timestamp": "20261114042512",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2501,7 +4116,6 @@
       "capture_timestamp": "20261110200117",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2519,7 +4133,6 @@
       "capture_timestamp": "20261110134419",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2537,7 +4150,6 @@
       "capture_timestamp": "20261116114231",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2555,7 +4167,6 @@
       "capture_timestamp": "20261110162119",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2573,7 +4184,6 @@
       "capture_timestamp": "20261108151613",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2591,7 +4201,6 @@
       "capture_timestamp": "20261108031040",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2609,7 +4218,6 @@
       "capture_timestamp": "20261106222159",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2627,7 +4235,6 @@
       "capture_timestamp": "20261118100728",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2645,7 +4252,6 @@
       "capture_timestamp": "20261107053148",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2663,7 +4269,6 @@
       "capture_timestamp": "20261115134054",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2681,7 +4286,6 @@
       "capture_timestamp": "20261108074920",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2699,7 +4303,6 @@
       "capture_timestamp": "20261106231843",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2717,7 +4320,6 @@
       "capture_timestamp": "20261108183643",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2735,7 +4337,6 @@
       "capture_timestamp": "20261107151945",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2753,7 +4354,6 @@
       "capture_timestamp": "20261113205552",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2771,7 +4371,6 @@
       "capture_timestamp": "20261115223156",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2789,7 +4388,6 @@
       "capture_timestamp": "20261107080612",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2807,7 +4405,6 @@
       "capture_timestamp": "20261112173506",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2825,7 +4422,6 @@
       "capture_timestamp": "20261112201356",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2843,7 +4439,6 @@
       "capture_timestamp": "20261114051610",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2861,7 +4456,6 @@
       "capture_timestamp": "20261111141528",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2879,7 +4473,6 @@
       "capture_timestamp": "20261107151741",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2897,7 +4490,6 @@
       "capture_timestamp": "20261106174905",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2915,7 +4507,6 @@
       "capture_timestamp": "20261111202302",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2933,7 +4524,6 @@
       "capture_timestamp": "20261107120735",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2951,7 +4541,6 @@
       "capture_timestamp": "20261109032232",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2969,7 +4558,6 @@
       "capture_timestamp": "20261114161630",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -2987,7 +4575,6 @@
       "capture_timestamp": "20261118191157",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3005,7 +4592,6 @@
       "capture_timestamp": "20261109222345",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3041,7 +4627,6 @@
       "capture_timestamp": "20261109010849",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3059,7 +4644,6 @@
       "capture_timestamp": "20261108061352",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3077,7 +4661,6 @@
       "capture_timestamp": "20261116052836",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3095,7 +4678,6 @@
       "capture_timestamp": "20261113060942",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3113,7 +4695,6 @@
       "capture_timestamp": "20261110095202",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3131,7 +4712,6 @@
       "capture_timestamp": "20261109193507",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3149,7 +4729,6 @@
       "capture_timestamp": "20261106232209",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3167,7 +4746,6 @@
       "capture_timestamp": "20261111093519",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3185,7 +4763,6 @@
       "capture_timestamp": "20261108173858",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3203,7 +4780,6 @@
       "capture_timestamp": "20261115103506",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3221,7 +4797,6 @@
       "capture_timestamp": "20261115151709",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3239,7 +4814,6 @@
       "capture_timestamp": "20261113090906",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3257,7 +4831,6 @@
       "capture_timestamp": "20261113003159",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3275,7 +4848,6 @@
       "capture_timestamp": "20261110230355",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3293,7 +4865,6 @@
       "capture_timestamp": "20261119065814",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3311,7 +4882,6 @@
       "capture_timestamp": "20261113173638",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3329,7 +4899,6 @@
       "capture_timestamp": "20261117061957",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3347,7 +4916,6 @@
       "capture_timestamp": "20261112113118",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3365,7 +4933,6 @@
       "capture_timestamp": "20261118100320",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3383,7 +4950,6 @@
       "capture_timestamp": "20261111232131",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3401,7 +4967,6 @@
       "capture_timestamp": "20261109033305",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3419,7 +4984,6 @@
       "capture_timestamp": "20261114081915",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3437,7 +5001,6 @@
       "capture_timestamp": "20261109192918",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3455,7 +5018,6 @@
       "capture_timestamp": "20261116094821",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3473,7 +5035,6 @@
       "capture_timestamp": "20261114004328",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3491,7 +5052,6 @@
       "capture_timestamp": "20261107024551",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3509,7 +5069,6 @@
       "capture_timestamp": "20261110225406",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3527,7 +5086,6 @@
       "capture_timestamp": "20261109034950",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3545,7 +5103,6 @@
       "capture_timestamp": "20261106232629",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3563,7 +5120,6 @@
       "capture_timestamp": "20261109220116",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3581,7 +5137,6 @@
       "capture_timestamp": "20261113214526",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3599,7 +5154,6 @@
       "capture_timestamp": "20261108074106",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3617,7 +5171,6 @@
       "capture_timestamp": "20261107140710",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3635,7 +5188,6 @@
       "capture_timestamp": "20261107061809",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -3653,7 +5205,6 @@
       "capture_timestamp": "20261119031319",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -8278,6 +9829,7 @@
       "capture_timestamp": "20260911023644",
       "mime": "text/html",
       "discovery_methods": [
+        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -10087,10 +11639,45 @@
   "provider_diagnostics": [
     {
       "provider": "commoncrawl",
-      "crawl": "CC-MAIN-2026-47",
+      "crawl": "CC-MAIN-2026-51",
       "pattern": "folders",
       "status": "ok",
       "candidates": 100
+    },
+    {
+      "provider": "commoncrawl",
+      "crawl": "CC-MAIN-2026-51",
+      "pattern": "legacy_folders",
+      "status": "error",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=drive.google.com%2Fdrive%2Fu%2F%2A%2Ffolders%2F%2A&output=json&filter=status%3A200&fl"
+    },
+    {
+      "provider": "commoncrawl",
+      "crawl": "CC-MAIN-2026-51",
+      "pattern": "mobile_folders",
+      "status": "error",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=drive.google.com%2Fdrive%2Fu%2F%2A%2Fmobile%2Ffolders%2F%2A&output=json&filter=status"
+    },
+    {
+      "provider": "commoncrawl",
+      "crawl": "CC-MAIN-2026-51",
+      "pattern": "files",
+      "status": "error",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=drive.google.com%2Ffile%2Fd%2F%2A&output=json&filter=status%3A200&fl=url%2Ctimestamp%"
+    },
+    {
+      "provider": "commoncrawl",
+      "crawl": "CC-MAIN-2026-51",
+      "pattern": "open_links",
+      "status": "error",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=drive.google.com%2Fopen%3Fid%3D%2A&output=json&filter=status%3A200&fl=url%2Ctimestamp"
+    },
+    {
+      "provider": "commoncrawl",
+      "crawl": "CC-MAIN-2026-47",
+      "pattern": "folders",
+      "status": "error",
+      "error": "504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=drive.google.com%2Fdrive%2Ffolders%2F%2A&output=json&filter=status%3A200&fl=url%2Ctimestamp%2Cstatus"
     },
     {
       "provider": "commoncrawl",
@@ -10119,41 +11706,6 @@
       "pattern": "open_links",
       "status": "error",
       "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=drive.google.com%2Fopen%3Fid%3D%2A&output=json&filter=status%3A200&fl=url%2Ctimestamp"
-    },
-    {
-      "provider": "commoncrawl",
-      "crawl": "CC-MAIN-2026-43",
-      "pattern": "folders",
-      "status": "error",
-      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-43-index?url=drive.google.com%2Fdrive%2Ffolders%2F%2A&output=json&filter=status%3A200&fl=url%2Ctim"
-    },
-    {
-      "provider": "commoncrawl",
-      "crawl": "CC-MAIN-2026-43",
-      "pattern": "legacy_folders",
-      "status": "error",
-      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-43-index?url=drive.google.com%2Fdrive%2Fu%2F%2A%2Ffolders%2F%2A&output=json&filter=status%3A200&fl"
-    },
-    {
-      "provider": "commoncrawl",
-      "crawl": "CC-MAIN-2026-43",
-      "pattern": "mobile_folders",
-      "status": "error",
-      "error": "504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-43-index?url=drive.google.com%2Fdrive%2Fu%2F%2A%2Fmobile%2Ffolders%2F%2A&output=json&filter=status%3A200&fl=url%2"
-    },
-    {
-      "provider": "commoncrawl",
-      "crawl": "CC-MAIN-2026-43",
-      "pattern": "files",
-      "status": "error",
-      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-43-index?url=drive.google.com%2Ffile%2Fd%2F%2A&output=json&filter=status%3A200&fl=url%2Ctimestamp%"
-    },
-    {
-      "provider": "commoncrawl",
-      "crawl": "CC-MAIN-2026-43",
-      "pattern": "open_links",
-      "status": "error",
-      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-43-index?url=drive.google.com%2Fopen%3Fid%3D%2A&output=json&filter=status%3A200&fl=url%2Ctimestamp"
     },
     {
       "provider": "searxng",
