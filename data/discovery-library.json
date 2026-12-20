@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-18T05:45:44.803395+00:00",
+  "generated_at": "2026-12-20T05:30:28.228328+00:00",
   "test_collection": {
     "root_id": "0B1lPp7clarJhNVRIdVBoNGdROHc",
     "root_url": "https://drive.google.com/drive/folders/0B1lPp7clarJhNVRIdVBoNGdROHc",
@@ -12,9 +12,9 @@
       "HTTP 401": 8
     }
   },
-  "folders_considered": 7,
-  "folders_with_media": 7,
-  "media_files": 144,
+  "folders_considered": 6,
+  "folders_with_media": 6,
+  "media_files": 138,
   "status_counts": {
     "HTTP 401": 8
   },
@@ -210,67 +210,6 @@
       ],
       "counts": {
         "videos": 8,
-        "audios": 0,
-        "outros_ignorados": 0
-      },
-      "category": "filmes_series",
-      "classification": "entertainment",
-      "inspection_status": "listed",
-      "evidence": "Classificação baseada no nome da pasta e nos nomes dos arquivos; documentos/imagens não são publicados.",
-      "classification_reason": "folder_name_context",
-      "included": true
-    },
-    {
-      "id": "0B-aGHs-YJiTgfmtTYWI1MTJyQjcwYTVYellyX1RlTUJyRGEycDg2UGJYLTR4TFhzQ2lUWUE",
-      "url": "https://drive.google.com/drive/folders/0B-aGHs-YJiTgfmtTYWI1MTJyQjcwYTVYellyX1RlTUJyRGEycDg2UGJYLTR4TFhzQ2lUWUE",
-      "title": "21 de Marzo-Seriedespots",
-      "verification_status": "page_reachable_unverified",
-      "files": [
-        {
-          "id": "0B-aGHs-YJiTgelIxLUppOUdSa2s",
-          "name": "ACR EdmundoFinal.mp4",
-          "url": "https://drive.google.com/file/d/0B-aGHs-YJiTgelIxLUppOUdSa2s/view",
-          "media_type": "video",
-          "category": "filmes_series"
-        },
-        {
-          "id": "0B-aGHs-YJiTgTFhZb1V5MF9ITVk",
-          "name": "ACR Final.mp4",
-          "url": "https://drive.google.com/file/d/0B-aGHs-YJiTgTFhZb1V5MF9ITVk/view",
-          "media_type": "video",
-          "category": "filmes_series"
-        },
-        {
-          "id": "0B-aGHs-YJiTgaFlZZXRvdjJmclE",
-          "name": "ACR Jose.mp4",
-          "url": "https://drive.google.com/file/d/0B-aGHs-YJiTgaFlZZXRvdjJmclE/view",
-          "media_type": "video",
-          "category": "filmes_series"
-        },
-        {
-          "id": "0B-aGHs-YJiTgRHNLRWFrd3FuQ0E",
-          "name": "ACR Juliana.mp4",
-          "url": "https://drive.google.com/file/d/0B-aGHs-YJiTgRHNLRWFrd3FuQ0E/view",
-          "media_type": "video",
-          "category": "filmes_series"
-        },
-        {
-          "id": "0B-aGHs-YJiTgTVpjSUEwaWdJZ28",
-          "name": "alerta contra el racismo final.mp4",
-          "url": "https://drive.google.com/file/d/0B-aGHs-YJiTgTVpjSUEwaWdJZ28/view",
-          "media_type": "video",
-          "category": "filmes_series"
-        },
-        {
-          "id": "0B-aGHs-YJiTgcmxqbXpKMnlqNHc",
-          "name": "Copia de alerta contra el racismo final.mp4",
-          "url": "https://drive.google.com/file/d/0B-aGHs-YJiTgcmxqbXpKMnlqNHc/view",
-          "media_type": "video",
-          "category": "filmes_series"
-        }
-      ],
-      "counts": {
-        "videos": 6,
         "audios": 0,
         "outros_ignorados": 0
       },
