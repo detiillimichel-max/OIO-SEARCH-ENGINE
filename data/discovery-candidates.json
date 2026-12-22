@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "OIO-SEARCH-ENGINE",
-  "updated_at": "2026-12-21T21:12:14.689604+00:00",
+  "updated_at": "2026-12-22T19:30:39.778166+00:00",
   "total_candidates": 684,
   "new_candidates_this_run": 0,
   "items": [
@@ -19,7 +19,6 @@
       "capture_timestamp": "20261210034713",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -37,7 +36,6 @@
       "capture_timestamp": "20261202060853",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -55,7 +53,6 @@
       "capture_timestamp": "20261203170328",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -73,7 +70,6 @@
       "capture_timestamp": "20261213091811",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -91,7 +87,6 @@
       "capture_timestamp": "20261212024925",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -109,7 +104,6 @@
       "capture_timestamp": "20261211103604",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -127,7 +121,6 @@
       "capture_timestamp": "20261212050928",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -145,7 +138,6 @@
       "capture_timestamp": "20261204150358",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -163,7 +155,6 @@
       "capture_timestamp": "20261211112105",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -181,7 +172,6 @@
       "capture_timestamp": "20261201100812",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -199,7 +189,6 @@
       "capture_timestamp": "20261209052158",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -217,7 +206,6 @@
       "capture_timestamp": "20261205103425",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -235,7 +223,6 @@
       "capture_timestamp": "20261210183609",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -253,7 +240,6 @@
       "capture_timestamp": "20261209051732",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -271,7 +257,6 @@
       "capture_timestamp": "20261213132924",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -289,7 +274,6 @@
       "capture_timestamp": "20261209013947",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -307,7 +291,6 @@
       "capture_timestamp": "20261209022855",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -325,7 +308,6 @@
       "capture_timestamp": "20261212060742",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -343,7 +325,6 @@
       "capture_timestamp": "20261211012826",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -361,7 +342,6 @@
       "capture_timestamp": "20261205073842",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -379,7 +359,6 @@
       "capture_timestamp": "20261206053835",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -397,7 +376,6 @@
       "capture_timestamp": "20261213094543",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -415,7 +393,6 @@
       "capture_timestamp": "20261212060133",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -433,7 +410,6 @@
       "capture_timestamp": "20261214075335",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -451,7 +427,6 @@
       "capture_timestamp": "20261205131306",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -469,7 +444,6 @@
       "capture_timestamp": "20261201095658",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -487,7 +461,6 @@
       "capture_timestamp": "20261206133917",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -505,7 +478,6 @@
       "capture_timestamp": "20261203023151",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -523,7 +495,6 @@
       "capture_timestamp": "20261210094444",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -541,7 +512,6 @@
       "capture_timestamp": "20261202042535",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -559,7 +529,6 @@
       "capture_timestamp": "20261205010127",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -577,7 +546,6 @@
       "capture_timestamp": "20261209104919",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -595,7 +563,6 @@
       "capture_timestamp": "20261209053931",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -613,7 +580,6 @@
       "capture_timestamp": "20261203051753",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -631,7 +597,6 @@
       "capture_timestamp": "20261214073441",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -649,7 +614,6 @@
       "capture_timestamp": "20261213101319",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -667,7 +631,6 @@
       "capture_timestamp": "20261211172357",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -685,7 +648,6 @@
       "capture_timestamp": "20261210132113",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -703,7 +665,6 @@
       "capture_timestamp": "20261213215433",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -721,7 +682,6 @@
       "capture_timestamp": "20261210191514",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -739,7 +699,6 @@
       "capture_timestamp": "20261202201635",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -757,7 +716,6 @@
       "capture_timestamp": "20261211040625",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -775,7 +733,6 @@
       "capture_timestamp": "20261214074528",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -793,7 +750,6 @@
       "capture_timestamp": "20261205164109",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -811,7 +767,6 @@
       "capture_timestamp": "20261212114832",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -829,7 +784,6 @@
       "capture_timestamp": "20261208200246",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -847,7 +801,6 @@
       "capture_timestamp": "20261213041157",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -865,7 +818,6 @@
       "capture_timestamp": "20261206115718",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -883,7 +835,6 @@
       "capture_timestamp": "20261214075248",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -901,7 +852,6 @@
       "capture_timestamp": "20261208171459",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -919,7 +869,6 @@
       "capture_timestamp": "20261205162302",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -937,7 +886,6 @@
       "capture_timestamp": "20261210025721",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -955,7 +903,6 @@
       "capture_timestamp": "20261202140130",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -973,7 +920,6 @@
       "capture_timestamp": "20261206084705",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -991,7 +937,6 @@
       "capture_timestamp": "20261212043926",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1009,7 +954,6 @@
       "capture_timestamp": "20261209044957",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1027,7 +971,6 @@
       "capture_timestamp": "20261209114138",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1045,7 +988,6 @@
       "capture_timestamp": "20261206175108",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1063,7 +1005,6 @@
       "capture_timestamp": "20261209231732",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1081,7 +1022,6 @@
       "capture_timestamp": "20261211140636",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1099,7 +1039,6 @@
       "capture_timestamp": "20261208035714",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1117,7 +1056,6 @@
       "capture_timestamp": "20261211044601",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1135,7 +1073,6 @@
       "capture_timestamp": "20261204122422",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1153,7 +1090,6 @@
       "capture_timestamp": "20261205035718",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1171,7 +1107,6 @@
       "capture_timestamp": "20261204203218",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1189,7 +1124,6 @@
       "capture_timestamp": "20261208194005",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1207,7 +1141,6 @@
       "capture_timestamp": "20261204221018",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1225,7 +1158,6 @@
       "capture_timestamp": "20261204221703",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1243,7 +1175,6 @@
       "capture_timestamp": "20261204221152",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1261,7 +1192,6 @@
       "capture_timestamp": "20261204220420",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1279,7 +1209,6 @@
       "capture_timestamp": "20261204221957",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1297,7 +1226,6 @@
       "capture_timestamp": "20261204221636",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1315,7 +1243,6 @@
       "capture_timestamp": "20261208200907",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1333,7 +1260,6 @@
       "capture_timestamp": "20261204221942",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1351,7 +1277,6 @@
       "capture_timestamp": "20261204220124",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1369,7 +1294,6 @@
       "capture_timestamp": "20261204213608",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1387,7 +1311,6 @@
       "capture_timestamp": "20261201155236",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1405,7 +1328,6 @@
       "capture_timestamp": "20261202005432",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1423,7 +1345,6 @@
       "capture_timestamp": "20261201120525",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1441,7 +1362,6 @@
       "capture_timestamp": "20261202164634",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1459,7 +1379,6 @@
       "capture_timestamp": "20261211232804",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1477,7 +1396,6 @@
       "capture_timestamp": "20261206150222",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1495,7 +1413,6 @@
       "capture_timestamp": "20261210160800",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1513,7 +1430,6 @@
       "capture_timestamp": "20261204182852",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1531,7 +1447,6 @@
       "capture_timestamp": "20261203113847",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1549,7 +1464,6 @@
       "capture_timestamp": "20261202101758",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1567,7 +1481,6 @@
       "capture_timestamp": "20261210091612",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1585,7 +1498,6 @@
       "capture_timestamp": "20261212120149",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1603,7 +1515,6 @@
       "capture_timestamp": "20261210190550",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1621,7 +1532,6 @@
       "capture_timestamp": "20261203075233",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1639,7 +1549,6 @@
       "capture_timestamp": "20261203092447",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1657,7 +1566,6 @@
       "capture_timestamp": "20261214075734",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1675,7 +1583,6 @@
       "capture_timestamp": "20261206115918",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1693,7 +1600,6 @@
       "capture_timestamp": "20261202010229",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1711,7 +1617,6 @@
       "capture_timestamp": "20261205092406",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1729,7 +1634,6 @@
       "capture_timestamp": "20261205063035",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -1747,7 +1651,6 @@
       "capture_timestamp": "20261213221401",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -4706,7 +4609,6 @@
       "capture_timestamp": "20261108094658",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -9926,7 +9828,6 @@
       "capture_timestamp": "20260911023644",
       "mime": "text/html",
       "discovery_methods": [
-        "commoncrawl:folders",
         "unknown"
       ]
     },
@@ -11738,8 +11639,8 @@
       "provider": "commoncrawl",
       "crawl": "CC-MAIN-2026-51",
       "pattern": "folders",
-      "status": "ok",
-      "candidates": 100
+      "status": "error",
+      "error": "504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=drive.google.com%2Fdrive%2Ffolders%2F%2A&output=json&filter=status%3A200&fl=url%2Ctimestamp%2Cstatus"
     },
     {
       "provider": "commoncrawl",
@@ -11774,13 +11675,14 @@
       "crawl": "CC-MAIN-2026-47",
       "pattern": "folders",
       "status": "error",
-      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=drive.google.com%2Fdrive%2Ffolders%2F%2A&output=json&filter=status%3A200&fl=url%2Ctim"
+      "error": "504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=drive.google.com%2Fdrive%2Ffolders%2F%2A&output=json&filter=status%3A200&fl=url%2Ctimestamp%2Cstatus"
     },
     {
       "provider": "commoncrawl",
       "crawl": "CC-MAIN-2026-47",
       "pattern": "legacy_folders",
-      "status": "no_matches"
+      "status": "error",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=drive.google.com%2Fdrive%2Fu%2F%2A%2Ffolders%2F%2A&output=json&filter=status%3A200&fl"
     },
     {
       "provider": "commoncrawl",
