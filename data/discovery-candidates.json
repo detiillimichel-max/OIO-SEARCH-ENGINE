@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "OIO-SEARCH-ENGINE",
-  "updated_at": "2026-12-25T06:36:14.241925+00:00",
+  "updated_at": "2026-12-25T18:53:50.775656+00:00",
   "total_candidates": 684,
   "new_candidates_this_run": 0,
   "items": [
@@ -11637,8 +11637,73 @@
   "provider_diagnostics": [
     {
       "provider": "commoncrawl",
-      "status": "unavailable",
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "crawl": "CC-MAIN-2026-51",
+      "pattern": "folders",
+      "status": "error",
+      "error": "504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=drive.google.com%2Fdrive%2Ffolders%2F%2A&output=json&filter=status%3A200&fl=url%2Ctimestamp%2Cstatus"
+    },
+    {
+      "provider": "commoncrawl",
+      "crawl": "CC-MAIN-2026-51",
+      "pattern": "legacy_folders",
+      "status": "error",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=drive.google.com%2Fdrive%2Fu%2F%2A%2Ffolders%2F%2A&output=json&filter=status%3A200&fl"
+    },
+    {
+      "provider": "commoncrawl",
+      "crawl": "CC-MAIN-2026-51",
+      "pattern": "mobile_folders",
+      "status": "error",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=drive.google.com%2Fdrive%2Fu%2F%2A%2Fmobile%2Ffolders%2F%2A&output=json&filter=status"
+    },
+    {
+      "provider": "commoncrawl",
+      "crawl": "CC-MAIN-2026-51",
+      "pattern": "files",
+      "status": "error",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=drive.google.com%2Ffile%2Fd%2F%2A&output=json&filter=status%3A200&fl=url%2Ctimestamp%"
+    },
+    {
+      "provider": "commoncrawl",
+      "crawl": "CC-MAIN-2026-51",
+      "pattern": "open_links",
+      "status": "error",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=drive.google.com%2Fopen%3Fid%3D%2A&output=json&filter=status%3A200&fl=url%2Ctimestamp"
+    },
+    {
+      "provider": "commoncrawl",
+      "crawl": "CC-MAIN-2026-47",
+      "pattern": "folders",
+      "status": "error",
+      "error": "504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=drive.google.com%2Fdrive%2Ffolders%2F%2A&output=json&filter=status%3A200&fl=url%2Ctimestamp%2Cstatus"
+    },
+    {
+      "provider": "commoncrawl",
+      "crawl": "CC-MAIN-2026-47",
+      "pattern": "legacy_folders",
+      "status": "error",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=drive.google.com%2Fdrive%2Fu%2F%2A%2Ffolders%2F%2A&output=json&filter=status%3A200&fl"
+    },
+    {
+      "provider": "commoncrawl",
+      "crawl": "CC-MAIN-2026-47",
+      "pattern": "mobile_folders",
+      "status": "error",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=drive.google.com%2Fdrive%2Fu%2F%2A%2Fmobile%2Ffolders%2F%2A&output=json&filter=status"
+    },
+    {
+      "provider": "commoncrawl",
+      "crawl": "CC-MAIN-2026-47",
+      "pattern": "files",
+      "status": "error",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=drive.google.com%2Ffile%2Fd%2F%2A&output=json&filter=status%3A200&fl=url%2Ctimestamp%"
+    },
+    {
+      "provider": "commoncrawl",
+      "crawl": "CC-MAIN-2026-47",
+      "pattern": "open_links",
+      "status": "error",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=drive.google.com%2Fopen%3Fid%3D%2A&output=json&filter=status%3A200&fl=url%2Ctimestamp"
     },
     {
       "provider": "searxng",
