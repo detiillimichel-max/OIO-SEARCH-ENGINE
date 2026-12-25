@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "OIO-SEARCH-ENGINE",
-  "updated_at": "2026-12-24T19:01:34.911521+00:00",
+  "updated_at": "2026-12-25T06:36:14.241925+00:00",
   "total_candidates": 684,
   "new_candidates_this_run": 0,
   "items": [
@@ -11638,7 +11638,7 @@
     {
       "provider": "commoncrawl",
       "status": "unavailable",
-      "error": "HTTPSConnectionPool(host='index.commoncrawl.org', port=443): Max retries exceeded with url: /collinfo.json (Caused by NewConnectionError(\"HTTPSConnection(host='index.commoncrawl.org', port=443): Failed to establish a new connection: [Errno "
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "provider": "searxng",
